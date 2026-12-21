@@ -63,6 +63,22 @@ a:focus-visible, summary:focus-visible {
 .desktop-nav { gap: clamp(24px, 4vw, 58px); font-size: 16px; }
 .header-actions { justify-self: end; gap: 21px; }
 .language { font-size: 13px; font-weight: 700; }
+.language-menu { position: relative; }
+.language-menu summary { display: grid; align-items: center; min-height: 44px; cursor: pointer; list-style: none; }
+.language-menu nav {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  display: grid;
+  min-width: 154px;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #19171c;
+  box-shadow: 0 12px 30px #0009;
+}
+.language-menu nav a { display: grid; align-items: center; min-height: 44px; padding: 6px 12px; font-size: 15px; }
+.language-menu nav a:hover, .language-menu nav a[aria-current] { color: var(--accent); }
 .desktop-nav a:hover, .site-footer a:hover, summary:hover { color: var(--accent); }
 .mobile-menu { display: none; }
 
@@ -257,6 +273,7 @@ h3 { letter-spacing: -.03em; }
 .features-stage .phone, .features-stage .phone-glass { border-radius: clamp(19px, 3.1vw, 41px); }
 .features-stage .phone-glass { border-radius: clamp(16px, 2.8vw, 35px); }
 .feature-copy h2, .progress-copy h2 { font-size: clamp(39px, 6.6vw, 89px); }
+:is(:lang(fr), :lang(es), :lang(it), :lang(zh-Hans)) :is(.feature-copy, .progress-copy) h2 { overflow-wrap: anywhere; }
 .feature-copy p { margin-top: 20px; }
 .feature-list { margin-top: clamp(18px, 3.1vw, 39px); font-size: clamp(13px, 1.44vw, 20px); font-weight: 650; }
 .feature-list li { padding-block: 10px; border-top: 1px solid var(--line); }
@@ -279,6 +296,7 @@ h3 { letter-spacing: -.03em; }
 }
 .widgets-section h2, .split-section h2 { font-size: clamp(32px, 4.4vw, 63px); }
 .widgets-section h2 { white-space: nowrap; }
+.widgets-section:lang(it) h2 { white-space: normal; }
 .widget-copy { margin-top: 29px; max-width: 440px; }
 .widget-copy > div + div { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 16px; }
 .widget-copy h3 { font-size: clamp(17px, 1.75vw, 23px); }

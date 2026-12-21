@@ -1,0 +1,45 @@
+---
+layout: "layouts/information.njk"
+permalink: "/it/privacy/index.html"
+canonicalPath: "/it/privacy/"
+title: "Informativa sulla privacy – i.Timer"
+description: "Scopri come i.Timer e il sito trattano dati locali, pubblicità, analisi, report di arresto anomalo e acquisti e come esercitare i tuoi diritti."
+heading: "Informativa sulla privacy"
+longHeading: true
+---
+{% set ui = locales[lang] %}
+{# Publication review: verify the released app configuration and applicable disclosures. #}
+<div class="article-body">
+  <p class="policy-updated">Ultimo aggiornamento: <time datetime="2026-12-21">21 dicembre 2026</time></p>
+
+  <h2>Titolare del trattamento</h2>
+  <p>{{ provider.name }} ({{ provider.businessName }}), {{ provider.street }}, {{ provider.postalCode }} {{ provider.city }}, {{ ui.publisherDetails.country }}, è il titolare del trattamento per i.Timer e questo sito. Scrivi a <a href="mailto:{{ provider.email }}">{{ provider.email }}</a> o consulta le <a href="{{ ui.legalUrl }}">{{ ui.legal }}</a> per i recapiti completi.</p>
+  <p>Usiamo Gmail per gestire l’indirizzo e-mail, il messaggio e gli allegati. Conserviamo la corrispondenza per il tempo necessario a rispondere o rispettare gli obblighi di legge. Le basi sono l’art. 6, par. 1, lett. b del GDPR per le richieste sugli acquisti, la lett. f per il legittimo interesse a rispondere agli altri messaggi e la lett. c per gli obblighi di conservazione. Consulta l’<a href="https://policies.google.com/privacy">informativa sulla privacy di Google</a>.</p>
+
+  <h2>Privacy sul sito</h2>
+  <p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> ospita il sito e registra gli indirizzi IP dei visitatori per ragioni di sicurezza. Il nostro legittimo interesse a fornire e proteggere il sito è la base del trattamento ai sensi dell’art. 6, par. 1, lett. f del GDPR. L’<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">informativa sulla privacy di GitHub</a> descrive il trattamento e la conservazione dei dati. Sulle vecchie pagine di contatto, <a href="https://fonts.googleblog.com/2022/11/your-privacy-and-google-fonts.html">Google Fonts</a> riceve l’indirizzo IP per caricare i caratteri.</p>
+
+  <h2>Dati memorizzati sul dispositivo</h2>
+  <p>i.Timer salva sul dispositivo i timer personalizzati, la cronologia degli allenamenti e le impostazioni per permetterti di usare l’app e consultare i progressi. Queste funzioni sono disponibili senza account. La base giuridica è l’art. 6, par. 1, lett. b del GDPR. I dati restano sul dispositivo finché non li cancelli, dove l’app lo consente, oppure finché non elimini l’app e i dati locali. Se attivi i backup di iOS, puoi gestirli nelle impostazioni del dispositivo.</p>
+
+  <h2>Pubblicità</h2>
+  <p>La versione gratuita mostra annunci di Google AdMob. Google può trattare indirizzi IP, identificativi pubblicitari o del dispositivo disponibili, interazioni con gli annunci e dati diagnostici per fornire e misurare gli annunci, prevenire le frodi e gestire il servizio. Premium rimuove gli annunci dall’app. Consulta le <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">informazioni di Google sui dati</a> e sulla <a href="https://policies.google.com/technologies/retention">conservazione</a>.</p>
+  <p>Quando la pubblicità si basa sul consenso ai sensi dell’art. 6, par. 1, lett. a del GDPR, puoi rifiutarlo nel modulo di Google o contattarci per revocarlo. Se i.Timer compare nelle impostazioni di tracciamento di iOS, puoi gestire separatamente l’autorizzazione di Apple.</p>
+
+  <h2>Analisi e dati diagnostici</h2>
+  <p>Usiamo Google Analytics per Firebase per capire come vengono usate le funzioni. Google riceve eventi di utilizzo, informazioni sull’app e sul dispositivo e identificativi dell’istanza dell’app. La conservazione dipende dalle <a href="https://support.google.com/analytics/answer/7667196?hl=en">nostre impostazioni di Analytics</a>.</p>
+  <p>Firebase Crashlytics invia a Google report di arresto anomalo, dettagli tecnici e identificativi dell’installazione per aiutarci a correggere i problemi. Dopo 90 giorni Google avvia l’eliminazione delle tracce di arresto anomalo e degli identificativi associati. Consulta le <a href="https://firebase.google.com/support/privacy">informazioni sulla privacy di Firebase</a>.</p>
+
+  <h2>Acquisti in-app</h2>
+  <p>Apple gestisce pagamenti, abbonamenti e registri degli acquisti secondo la sua <a href="https://www.apple.com/legal/privacy/">informativa sulla privacy</a>. i.Timer usa i dati di acquisto di StoreKit per sbloccare o ripristinare Premium ai sensi dell’art. 6, par. 1, lett. b del GDPR.</p>
+
+  <h2>Notifiche locali</h2>
+  <p>Se attivi i promemoria, i.Timer salva giorni e orari e pianifica le notifiche sul dispositivo per fornirti il servizio richiesto, ai sensi dell’art. 6, par. 1, lett. b del GDPR. Puoi rimuoverle nell’app o modificare l’autorizzazione dalle impostazioni di iOS.</p>
+
+  <h2>Trasferimenti internazionali</h2>
+  <p>GitHub, Google e Apple possono trattare dati fuori dallo Spazio economico europeo, anche negli Stati Uniti. Le loro informative spiegano questi trattamenti. Contattaci per conoscere le garanzie applicabili ai tuoi dati o per chiederne una copia.</p>
+
+  <h2>I tuoi diritti</h2>
+  <p>Alle condizioni previste dal GDPR, puoi chiedere accesso, rettifica, cancellazione, limitazione del trattamento o portabilità dei dati. Puoi opporti al trattamento basato sul legittimo interesse e revocare il consenso in qualsiasi momento. La revoca non incide sulla liceità del trattamento precedente.</p>
+  <p>Per esercitare i tuoi diritti o richiedere la cancellazione, scrivi a <a href="mailto:{{ provider.email }}">{{ provider.email }}</a>. Hai anche il diritto di presentare un reclamo a un’autorità per la protezione dei dati.</p>
+</div>

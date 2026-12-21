@@ -5,15 +5,21 @@
       <a href="{{ homePath }}#free-features">{{ ui.features }}</a>
       <a href="{{ homePath }}#premium">{{ ui.premium }}</a>
       <a href="{{ homePath }}#training-guide">{{ ui.guide }}</a>
-      {% if canonicalPath == homePath %}<a href="#faq">{{ ui.faq }}</a>{% endif %}
+      {% if canonicalPath == homePath %}<a href="#faq">{{ ui.faqNav or ui.faq }}</a>{% endif %}
     </nav>
     <div class="header-actions">
-      {% for alternate in alternates %}
-        {% if alternate.data.lang != lang %}
-          {% set label = ui.languageLinks[alternate.data.lang] or locales[alternate.data.lang].language %}
-          <a class="language" href="{{ alternate.data.canonicalPath }}" hreflang="{{ alternate.data.lang }}" aria-label="{{ label }}" title="{{ label }}">{{ ui.shortLanguage }}</a>
-        {% endif %}
-      {% endfor %}
+      {% if alternates.length > 1 %}
+        {% set languageLabel = ui.languageMenuLabel or ui.language %}
+        <details class="language-menu" data-language-menu>
+          <summary class="language" title="{{ languageLabel }}" aria-label="{{ languageLabel }} ({{ ui.shortLanguage }})">{{ ui.shortLanguage }}</summary>
+          <nav aria-label="{{ languageLabel }}">
+            {% for alternate in alternates %}
+              {% set language = locales[alternate.data.lang] %}
+              <a href="{{ alternate.data.canonicalPath }}" hreflang="{{ alternate.data.lang }}" lang="{{ alternate.data.lang }}"{% if alternate.data.lang == lang %} aria-current="page"{% endif %}>{{ language.language }}</a>
+            {% endfor %}
+          </nav>
+        </details>
+      {% endif %}
       <a class="button header-download" href="{{ ui.appStoreUrl or site.appStore }}" aria-label="{{ ui.appStoreDownload }}" data-header-download>{{ ui.download }}</a>
       <details class="mobile-menu" data-mobile-menu>
         <summary>{{ ui.menuLabel }}</summary>
@@ -21,7 +27,7 @@
           <a href="{{ homePath }}#free-features">{{ ui.features }}</a>
           <a href="{{ homePath }}#premium">{{ ui.premium }}</a>
           <a href="{{ homePath }}#training-guide">{{ ui.guide }}</a>
-          {% if canonicalPath == homePath %}<a href="#faq">{{ ui.faq }}</a>{% endif %}
+          {% if canonicalPath == homePath %}<a href="#faq">{{ ui.faqNav or ui.faq }}</a>{% endif %}
         </nav>
       </details>
     </div>

@@ -1,6 +1,6 @@
 const header = document.querySelector("[data-header]");
 const heroDownload = document.querySelector("[data-hero-download]");
-const menu = document.querySelector("[data-mobile-menu]");
+const menus = document.querySelectorAll("[data-mobile-menu], [data-language-menu]");
 
 if (header && heroDownload && "IntersectionObserver" in window) {
   let downloadObserver;
@@ -22,7 +22,7 @@ if (header && heroDownload && "IntersectionObserver" in window) {
   window.addEventListener("resize", observeDownload, { passive: true });
 }
 
-if (menu) {
+for (const menu of menus) {
   menu.addEventListener("click", (event) => {
     if (event.target.closest("a")) menu.open = false;
   });
@@ -31,6 +31,13 @@ if (menu) {
     if (event.key === "Escape" && menu.open) {
       menu.open = false;
       menu.querySelector("summary").focus();
+    }
+  });
+
+  menu.addEventListener("toggle", () => {
+    if (!menu.open) return;
+    for (const other of menus) {
+      if (other !== menu) other.open = false;
     }
   });
 }

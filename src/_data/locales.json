@@ -2,7 +2,7 @@
   "en": {
     "language": "English",
     "shortLanguage": "EN",
-    "languageLinks": { "de": "Switch to German" },
+    "languageMenuLabel": "Choose language",
     "socialLocale": "en_US",
     "navigationLabel": "Main navigation",
     "footerLabel": "Footer navigation",
@@ -189,7 +189,7 @@
   "de": {
     "language": "Deutsch",
     "shortLanguage": "DE",
-    "languageLinks": { "en": "Auf Englisch wechseln" },
+    "languageMenuLabel": "Sprache auswählen",
     "socialLocale": "de_DE",
     "navigationLabel": "Hauptnavigation",
     "footerLabel": "Links in der Fußzeile",
@@ -369,5 +369,743 @@
       "email": "E-Mail"
     },
     "informationImageAlt": "i.Timer mit einem laufenden Tabata-Training auf einem iPhone"
+  },
+  "fr": {
+    "language": "Français",
+    "shortLanguage": "FR",
+    "languageMenuLabel": "Choisir la langue",
+    "navigationLabel": "Navigation principale",
+    "footerLabel": "Liens de pied de page",
+    "skipLink": "Aller au contenu",
+    "menuLabel": "Menu",
+    "features": "Fonctionnalités",
+    "guide": "Guide d’entraînement",
+    "faq": "FAQ",
+    "premium": "Premium",
+    "download": "Télécharger",
+    "appStoreDownload": "Télécharger sur l’App Store",
+    "contact": "Contact",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "socialLocale": "fr_FR",
+    "imageLocale": "fr/",
+    "priceCurrency": "EUR",
+    "appStoreUrl": "https://apps.apple.com/fr/app/id6504049425",
+    "contactUrl": "/fr/contact/",
+    "legalUrl": "/fr/legal-notice/",
+    "privacyUrl": "/fr/privacy/",
+    "guideUrl": "/fr/training-guide/",
+    "support": {
+      "heading": "Assistance par e-mail",
+      "description": "Assistance technique, questions et suggestions.",
+      "action": "Envoyer un e-mail",
+      "legalLead": "Retrouve toutes nos coordonnées dans les"
+    },
+    "publisherDetails": {
+      "lead": "Informations sur l’éditeur conformément à",
+      "law": "l’article 5 de la loi allemande sur les services numériques (DDG)",
+      "country": "Allemagne",
+      "phone": "Téléphone",
+      "email": "E-mail"
+    },
+    "freeFeatures": {
+      "heading": "Entraîne-toi sans limites.",
+      "intro": "Tout cela est inclus gratuitement.",
+      "items": {
+        "workouts": {
+          "title": "Séances illimitées",
+          "description": "Aucune période d’essai, aucun nombre maximal de séances."
+        },
+        "timers": {
+          "title": "Minuteurs personnalisés illimités",
+          "description": "Crée et enregistre tes propres intervalles."
+        },
+        "account": {
+          "title": "Aucun compte requis",
+          "description": "Télécharge l’app et commence à t’entraîner."
+        },
+        "offline": {
+          "title": "Fonctionne hors ligne",
+          "description": "Entraîne-toi partout, à tout moment."
+        },
+        "audio": {
+          "title": "Audio en arrière-plan",
+          "description": "Poursuis ta séance même quand l’écran est verrouillé."
+        },
+        "widgets": {
+          "title": "Widgets d’écran verrouillé",
+          "description": "Accède rapidement à i.Timer et à ta dernière activité."
+        }
+      }
+    },
+    "informationImageAlt": "Minuteur Tabata dans i.Timer, avec cercle de compte à rebours rose, temps restant et commandes de lecture",
+    "home": {
+      "heroDescription": [
+        "Ton minuteur d’intervalles gratuit",
+        "pour le HIIT, le Tabata et l’EMOM."
+      ],
+      "featuresHeading": [
+        "Trouve",
+        "ton rythme."
+      ],
+      "featuresDescription": "Pars d’un modèle ou enregistre ton propre minuteur. Entraîne-toi hors ligne, sans compte ni période d’essai.",
+      "progressHeading": [
+        "Suis tes",
+        "progrès."
+      ],
+      "progressDescription": "Retrouve ta dernière séance en un coup d’œil. Avec Premium, consulte tes statistiques par semaine, mois ou année et retrouve tes anciennes séances.",
+      "widgetsHeading": "À toi de jouer.",
+      "widgetsTitle": "Widgets",
+      "widgetsDescription": "Ouvre i.Timer depuis l’écran verrouillé ou affiche la séance du jour sur l’écran d’accueil. Premium ajoute un widget de bilan hebdomadaire.",
+      "remindersTitle": "Rappels d’entraînement",
+      "remindersDescription": "Choisis les jours et les heures où tu veux t’entraîner.",
+      "premiumHeading": "Passe à Premium.",
+      "premiumDescription": "Les formules Annuel et À vie donnent accès aux mêmes fonctionnalités Premium.",
+      "viewInStore": "Voir sur l’App Store",
+      "guideDescription": "Découvre les méthodes qui rythment tes séances.",
+      "pressHeading": "Ils parlent d’i.Timer",
+      "finalHeading": "Prêt à t’entraîner ?",
+      "featureItems": [
+        "Modèles pour le HIIT, le Tabata, l’EMOM et la boxe",
+        "Durées d’effort et de repos et nombre de séries personnalisables",
+        "Signaux sonores accessibles même lorsque l’écran est verrouillé"
+      ],
+      "premiumBenefits": [
+        "Sans publicité",
+        "Suivi détaillé de tes entraînements",
+        "Sons personnalisés",
+        "Mode sombre et apparence adaptative",
+        "Minuteur en mode focus",
+        "Widgets Premium",
+        "Futures fonctionnalités Premium"
+      ],
+      "plans": [
+        {
+          "name": "Annuel",
+          "description": "Abonnement annuel"
+        },
+        {
+          "name": "À vie",
+          "description": "Achat unique"
+        }
+      ],
+      "guideItems": {
+        "hiit": {
+          "title": "HIIT",
+          "description": "Des intervalles intenses suivis de récupération."
+        },
+        "tabata": {
+          "title": "Tabata",
+          "description": "20 secondes d’effort, 10 secondes de repos."
+        },
+        "emom": {
+          "title": "EMOM",
+          "description": "Un nouveau tour à chaque minute."
+        },
+        "interval-training": {
+          "title": "Entraînement fractionné",
+          "description": "Apprends à doser effort et récupération."
+        },
+        "boxing": {
+          "title": "Boxe",
+          "description": "Organise tes rounds et tes pauses."
+        }
+      },
+      "faqItems": [
+        {
+          "question": "i.Timer est-il gratuit ?",
+          "answer": "Oui. Tu peux utiliser i.Timer gratuitement aussi longtemps que tu veux, sans période d’essai. Premium reste facultatif."
+        },
+        {
+          "question": "Quels entraînements puis-je faire avec i.Timer ?",
+          "answer": "HIIT, Tabata, EMOM, boxe, course par intervalles, circuit training et autres séances chronométrées. Les modèles prêts à l’emploi te permettent de démarrer tout de suite."
+        },
+        {
+          "question": "Puis-je créer mes propres minuteurs d’intervalles ?",
+          "answer": "Oui. Définis la durée d’effort et de repos ainsi que le nombre de séries. Tu peux enregistrer autant de minuteurs que tu veux."
+        },
+        {
+          "question": "i.Timer fonctionne-t-il en arrière-plan ?",
+          "answer": "Oui. Le minuteur peut continuer quand tu verrouilles l’écran ou passes à une autre app. Des signaux sonores marquent le début et la fin des intervalles."
+        },
+        {
+          "question": "i.Timer fonctionne-t-il hors ligne ?",
+          "answer": "Oui. Tu peux faire tes séances sans connexion Internet."
+        },
+        {
+          "question": "Dois-je créer un compte ?",
+          "answer": "Non. Télécharge i.Timer et commence à t’entraîner. Aucune inscription ni connexion nécessaire."
+        },
+        {
+          "question": "Que comprend i.Timer Premium ?",
+          "answer": "Premium supprime les publicités et débloque notamment des sons personnalisés, le minuteur en mode focus et des statistiques d’entraînement détaillées."
+        },
+        {
+          "question": "Quelle différence entre Annuel et À vie ?",
+          "answer": "Annuel est un abonnement, tandis qu’À vie s’achète en une fois. Les fonctionnalités Premium sont les mêmes."
+        }
+      ],
+      "timerAlt": "Minuteur Tabata dans i.Timer, avec cercle de compte à rebours rose, temps restant et commandes de lecture",
+      "homeAlt": "Écran d’accueil d’i.Timer présentant la dernière activité et les minuteurs enregistrés",
+      "editorAlt": "Création d’un minuteur avec 30 secondes d’effort, 15 secondes de repos et trois séries",
+      "progressAlt": "Écran des progrès dans i.Timer avec graphique hebdomadaire, temps d’effort et de repos, jours actifs et meilleur jour",
+      "widgetTodayAlt": "Widget de la journée avec durée totale et barre des temps d’effort et de repos",
+      "widgetWeeklyAlt": "Widget de la semaine avec durée totale, jours actifs et détail par jour",
+      "guideImageAlt": "Vue de profil d’un homme s’entraînant sur un sac de frappe dans une salle peu éclairée"
+    }
+  },
+  "es": {
+    "language": "Español",
+    "shortLanguage": "ES",
+    "languageMenuLabel": "Elegir idioma",
+    "navigationLabel": "Navegación principal",
+    "footerLabel": "Enlaces del pie de página",
+    "skipLink": "Ir al contenido",
+    "menuLabel": "Menú",
+    "features": "Funciones",
+    "guide": "Guía de entrenamiento",
+    "faq": "Preguntas frecuentes",
+    "faqNav": "FAQ",
+    "premium": "Premium",
+    "download": "Descargar",
+    "appStoreDownload": "Descargar en el App Store",
+    "contact": "Contacto",
+    "legal": "Aviso legal",
+    "privacy": "Privacidad",
+    "socialLocale": "es_ES",
+    "imageLocale": "es/",
+    "priceCurrency": "EUR",
+    "appStoreUrl": "https://apps.apple.com/es/app/id6504049425",
+    "contactUrl": "/es/contact/",
+    "legalUrl": "/es/legal-notice/",
+    "privacyUrl": "/es/privacy/",
+    "guideUrl": "/es/training-guide/",
+    "support": {
+      "heading": "Soporte por correo",
+      "description": "Ayuda técnica, preguntas y sugerencias.",
+      "action": "Enviar un correo",
+      "legalLead": "Consulta todos los datos de contacto en el"
+    },
+    "publisherDetails": {
+      "lead": "Información del prestador de servicios conforme al",
+      "law": "artículo 5 de la Ley alemana de Servicios Digitales (DDG)",
+      "country": "Alemania",
+      "phone": "Teléfono",
+      "email": "Correo electrónico"
+    },
+    "freeFeatures": {
+      "heading": "Entrena sin límites.",
+      "intro": "Todo esto está incluido gratis.",
+      "items": {
+        "workouts": {
+          "title": "Sesiones ilimitadas",
+          "description": "Sin periodo de prueba ni límite de sesiones."
+        },
+        "timers": {
+          "title": "Temporizadores personalizados ilimitados",
+          "description": "Crea y guarda tus propios intervalos."
+        },
+        "account": {
+          "title": "Sin cuenta",
+          "description": "Descarga la app y empieza a entrenar."
+        },
+        "offline": {
+          "title": "Funciona sin conexión",
+          "description": "Entrena donde y cuando quieras."
+        },
+        "audio": {
+          "title": "Audio en segundo plano",
+          "description": "Sigue entrenando con la pantalla bloqueada."
+        },
+        "widgets": {
+          "title": "Widgets de pantalla bloqueada",
+          "description": "Accede a i.Timer y a tu última actividad de un vistazo."
+        }
+      }
+    },
+    "informationImageAlt": "Temporizador Tabata en i.Timer con aro rosa de cuenta atrás, tiempo restante y controles de reproducción",
+    "home": {
+      "heroDescription": [
+        "Tu temporizador de intervalos gratis",
+        "para HIIT, Tabata y EMOM."
+      ],
+      "featuresHeading": [
+        "A tu",
+        "ritmo."
+      ],
+      "featuresDescription": "Empieza con un plan predefinido o guarda tu propio temporizador. Entrena sin conexión, sin cuenta y sin periodo de prueba.",
+      "progressHeading": [
+        "Mide tu",
+        "progreso."
+      ],
+      "progressDescription": "Consulta tu última sesión de un vistazo. Con Premium puedes revisar tus estadísticas semanales, mensuales y anuales y volver a ver sesiones pasadas.",
+      "widgetsHeading": "Hora de entrenar.",
+      "widgetsTitle": "Widgets",
+      "widgetsDescription": "Abre i.Timer desde la pantalla bloqueada o consulta el entrenamiento de hoy en la pantalla de inicio. Premium incluye un widget de resumen semanal.",
+      "remindersTitle": "Recordatorios de entrenamiento",
+      "remindersDescription": "Elige los días y las horas a los que quieres entrenar.",
+      "premiumHeading": "Pásate a Premium.",
+      "premiumDescription": "Anual y De por vida desbloquean las mismas funciones Premium.",
+      "viewInStore": "Ver en el App Store",
+      "guideDescription": "Descubre cómo funcionan tus tipos de entrenamiento.",
+      "pressHeading": "i.Timer en otros medios",
+      "finalHeading": "¿Todo listo para entrenar?",
+      "featureItems": [
+        "Planes predefinidos para HIIT, Tabata, EMOM y asaltos de boxeo",
+        "Personaliza el tiempo de actividad, el descanso y el número de rondas",
+        "Avisos sonoros incluso con la pantalla bloqueada"
+      ],
+      "premiumBenefits": [
+        "Sin anuncios",
+        "Progreso de entrenamiento detallado",
+        "Sonidos personalizados",
+        "Modo oscuro y apariencia adaptativa",
+        "Temporizador de enfoque minimalista",
+        "Widgets Premium",
+        "Futuras funciones Premium"
+      ],
+      "plans": [
+        {
+          "name": "Anual",
+          "description": "Suscripción anual"
+        },
+        {
+          "name": "De por vida",
+          "description": "Pago único"
+        }
+      ],
+      "guideItems": {
+        "hiit": {
+          "title": "HIIT",
+          "description": "Intervalos de alta intensidad y recuperación."
+        },
+        "tabata": {
+          "title": "Tabata",
+          "description": "20 segundos de actividad y 10 de descanso."
+        },
+        "emom": {
+          "title": "EMOM",
+          "description": "Empieza una ronda cada minuto."
+        },
+        "interval-training": {
+          "title": "Entrenamiento por intervalos",
+          "description": "Combina el esfuerzo y la recuperación."
+        },
+        "boxing": {
+          "title": "Boxeo",
+          "description": "Organiza tus asaltos y descansos."
+        }
+      },
+      "faqItems": [
+        {
+          "question": "¿i.Timer es gratis?",
+          "answer": "Sí. Puedes usar i.Timer gratis todo el tiempo que quieras. No hay periodo de prueba y Premium es totalmente opcional."
+        },
+        {
+          "question": "¿Qué entrenamientos puedo hacer con i.Timer?",
+          "answer": "i.Timer sirve para HIIT, Tabata, EMOM, boxeo, carrera por intervalos, circuitos y otros entrenamientos por tiempo. Los planes predefinidos te permiten empezar enseguida."
+        },
+        {
+          "question": "¿Puedo crear mis propios temporizadores por intervalos?",
+          "answer": "Sí. Configura los tiempos de actividad y de descanso y el número de rondas. Puedes guardar todos los temporizadores que quieras."
+        },
+        {
+          "question": "¿i.Timer funciona en segundo plano?",
+          "answer": "Sí. El temporizador puede seguir funcionando con la pantalla bloqueada o mientras usas otra app. Las señales sonoras marcan el principio y el final de cada intervalo."
+        },
+        {
+          "question": "¿i.Timer funciona sin conexión?",
+          "answer": "Sí. Puedes completar tus entrenamientos sin conexión a Internet."
+        },
+        {
+          "question": "¿Tengo que crear una cuenta?",
+          "answer": "No. Descarga i.Timer y empieza a entrenar, sin registrarte ni iniciar sesión."
+        },
+        {
+          "question": "¿Qué incluye i.Timer Premium?",
+          "answer": "Premium elimina los anuncios y desbloquea funciones como los sonidos personalizados, el temporizador de enfoque y las estadísticas detalladas."
+        },
+        {
+          "question": "¿Qué diferencia hay entre Anual y De por vida?",
+          "answer": "Anual es una suscripción que se renueva cada año. De por vida es un pago único. Ambos desbloquean las mismas funciones de Premium."
+        }
+      ],
+      "timerAlt": "Temporizador Tabata en i.Timer con aro rosa de cuenta atrás, tiempo restante y controles de reproducción",
+      "homeAlt": "Pantalla de inicio de i.Timer con la última actividad y la lista de temporizadores guardados",
+      "editorAlt": "Editor de un nuevo temporizador con 30 segundos de actividad, 15 de descanso y tres series",
+      "progressAlt": "Pantalla de progreso de i.Timer con gráfico semanal de actividad y descanso, días activos y mejor día",
+      "widgetTodayAlt": "Widget de hoy con el tiempo total de entrenamiento y una barra de actividad y descanso",
+      "widgetWeeklyAlt": "Widget semanal con tiempo total, días activos y desglose diario",
+      "guideImageAlt": "Vista lateral de un hombre que entrena con un saco de boxeo en un gimnasio con poca luz"
+    }
+  },
+  "it": {
+    "language": "Italiano",
+    "shortLanguage": "IT",
+    "languageMenuLabel": "Scegli la lingua",
+    "navigationLabel": "Navigazione principale",
+    "footerLabel": "Link a piè di pagina",
+    "skipLink": "Vai al contenuto",
+    "menuLabel": "Menu",
+    "features": "Funzioni",
+    "guide": "Guida all’allenamento",
+    "faq": "FAQ",
+    "premium": "Premium",
+    "download": "Scarica",
+    "appStoreDownload": "Scarica sull’App Store",
+    "contact": "Contatti",
+    "legal": "Note legali",
+    "privacy": "Privacy",
+    "socialLocale": "it_IT",
+    "imageLocale": "it/",
+    "priceCurrency": "EUR",
+    "appStoreUrl": "https://apps.apple.com/it/app/id6504049425",
+    "contactUrl": "/it/contact/",
+    "legalUrl": "/it/legal-notice/",
+    "privacyUrl": "/it/privacy/",
+    "guideUrl": "/it/training-guide/",
+    "support": {
+      "heading": "Assistenza via e-mail",
+      "description": "Supporto tecnico, domande e suggerimenti.",
+      "action": "Invia un’e-mail",
+      "legalLead": "Trovi tutti i nostri recapiti nelle"
+    },
+    "publisherDetails": {
+      "lead": "Informazioni sul fornitore ai sensi del",
+      "law": "§ 5 della legge tedesca sui servizi digitali (DDG)",
+      "country": "Germania",
+      "phone": "Telefono",
+      "email": "E-mail"
+    },
+    "freeFeatures": {
+      "heading": "Allenati senza limiti.",
+      "intro": "Tutte queste funzioni sono gratuite.",
+      "items": {
+        "workouts": {
+          "title": "Allenamenti illimitati",
+          "description": "Nessun periodo di prova, nessun limite alle sessioni."
+        },
+        "timers": {
+          "title": "Timer personalizzati illimitati",
+          "description": "Crea e salva i tuoi intervalli."
+        },
+        "account": {
+          "title": "Nessun account",
+          "description": "Scarica l’app e inizia ad allenarti."
+        },
+        "offline": {
+          "title": "Funziona offline",
+          "description": "Allenati ovunque, quando vuoi."
+        },
+        "audio": {
+          "title": "Audio in background",
+          "description": "Continua ad allenarti con lo schermo bloccato."
+        },
+        "widgets": {
+          "title": "Widget per la schermata di blocco",
+          "description": "Accedi subito a i.Timer e all’ultima attività."
+        }
+      }
+    },
+    "informationImageAlt": "Timer Tabata in i.Timer con anello rosa del conto alla rovescia, tempo restante e comandi di riproduzione",
+    "home": {
+      "heroDescription": [
+        "Il timer a intervalli gratuito",
+        "per HIIT, Tabata ed EMOM."
+      ],
+      "featuresHeading": [
+        "Segui il",
+        "tuo ritmo."
+      ],
+      "featuresDescription": "Parti da un modello o salva il tuo timer. Allenati offline, senza account e senza periodo di prova.",
+      "progressHeading": [
+        "Segui i tuoi",
+        "progressi."
+      ],
+      "progressDescription": "Ritrova l’ultimo allenamento a colpo d’occhio. Con Premium puoi consultare le statistiche per settimana, mese e anno e rivedere le sessioni passate.",
+      "widgetsHeading": "È l’ora di allenarsi.",
+      "widgetsTitle": "Widget",
+      "widgetsDescription": "Apri i.Timer dalla schermata di blocco o consulta l’allenamento di oggi sulla schermata Home. Premium aggiunge un widget con il riepilogo settimanale.",
+      "remindersTitle": "Promemoria di allenamento",
+      "remindersDescription": "Scegli i giorni e gli orari in cui vuoi allenarti.",
+      "premiumHeading": "Passa a Premium.",
+      "premiumDescription": "Annuale e A vita sbloccano le stesse funzioni Premium.",
+      "viewInStore": "Vedi sull’App Store",
+      "guideDescription": "Scopri come funzionano i tuoi allenamenti.",
+      "pressHeading": "Parlano di i.Timer",
+      "finalHeading": "Pronto ad allenarti?",
+      "featureItems": [
+        "Modelli per HIIT, Tabata, EMOM e round di boxe",
+        "Durata di attività e recupero e numero di round personalizzabili",
+        "Segnali audio anche a schermo bloccato"
+      ],
+      "premiumBenefits": [
+        "Nessuna pubblicità",
+        "Progressi di allenamento dettagliati",
+        "Suoni personalizzati",
+        "Modalità scura e aspetto adattivo",
+        "Timer focalizzato e minimalista",
+        "Widget Premium",
+        "Funzioni Premium future"
+      ],
+      "plans": [
+        {
+          "name": "Annuale",
+          "description": "Abbonamento annuale"
+        },
+        {
+          "name": "A vita",
+          "description": "Acquisto una tantum"
+        }
+      ],
+      "guideItems": {
+        "hiit": {
+          "title": "HIIT",
+          "description": "Intervalli ad alta intensità e recupero."
+        },
+        "tabata": {
+          "title": "Tabata",
+          "description": "20 secondi di lavoro e 10 di recupero."
+        },
+        "emom": {
+          "title": "EMOM",
+          "description": "Un nuovo round ogni minuto."
+        },
+        "interval-training": {
+          "title": "Allenamento a intervalli",
+          "description": "Abbina lavoro e recupero."
+        },
+        "boxing": {
+          "title": "Boxe",
+          "description": "Organizza round e pause."
+        }
+      },
+      "faqItems": [
+        {
+          "question": "i.Timer è gratuito?",
+          "answer": "Sì. Puoi usare i.Timer gratis per tutto il tempo che vuoi. Non c’è un periodo di prova e Premium è facoltativo."
+        },
+        {
+          "question": "Quali allenamenti posso fare con i.Timer?",
+          "answer": "i.Timer è pensato per HIIT, Tabata, EMOM, boxe, corsa a intervalli, allenamento a circuito e altri workout a tempo. Con i modelli pronti puoi partire subito."
+        },
+        {
+          "question": "Posso creare i miei timer a intervalli?",
+          "answer": "Sì. Imposta i tempi di attività e recupero e il numero di round. Puoi creare e salvare tutti i timer che vuoi."
+        },
+        {
+          "question": "i.Timer funziona in background?",
+          "answer": "Sì. Il timer può continuare anche quando lo schermo è bloccato o passi a un’altra app. I segnali audio indicano l’inizio e la fine degli intervalli."
+        },
+        {
+          "question": "i.Timer funziona offline?",
+          "answer": "Sì. Puoi allenarti senza connessione a Internet."
+        },
+        {
+          "question": "Devo creare un account?",
+          "answer": "No. Scarica i.Timer e inizia ad allenarti, senza registrarti né accedere."
+        },
+        {
+          "question": "Cosa include i.Timer Premium?",
+          "answer": "Premium elimina la pubblicità e sblocca funzioni come i suoni personalizzati, il timer focalizzato e le statistiche dettagliate."
+        },
+        {
+          "question": "Che differenza c’è tra Annuale e A vita?",
+          "answer": "Annuale è un abbonamento annuale, mentre A vita si acquista una sola volta. Le funzioni Premium sono le stesse."
+        }
+      ],
+      "timerAlt": "Timer Tabata in i.Timer con anello rosa del conto alla rovescia, tempo restante e comandi di riproduzione",
+      "homeAlt": "Schermata iniziale di i.Timer con l’ultima attività e l’elenco dei timer salvati",
+      "editorAlt": "Schermata di creazione di un timer con 30 secondi di attività, 15 di recupero e tre serie",
+      "progressAlt": "Schermata dei progressi di i.Timer con grafico settimanale dei tempi di lavoro e recupero, giorni attivi e giorno migliore",
+      "widgetTodayAlt": "Widget di oggi con il tempo totale e una barra con i tempi di attività e recupero",
+      "widgetWeeklyAlt": "Widget settimanale con tempo totale, giorni attivi e dettaglio per giorno",
+      "guideImageAlt": "Vista laterale di un uomo che si allena al sacco in una palestra poco illuminata"
+    }
+  },
+  "zh-Hans": {
+    "language": "简体中文",
+    "shortLanguage": "简中",
+    "languageMenuLabel": "选择语言",
+    "sentenceEnd": "。",
+    "navigationLabel": "主导航",
+    "footerLabel": "页脚链接",
+    "skipLink": "跳到正文",
+    "menuLabel": "菜单",
+    "features": "功能",
+    "guide": "训练指南",
+    "faq": "常见问题",
+    "premium": "高级版",
+    "download": "下载",
+    "appStoreDownload": "在 App Store 下载",
+    "contact": "联系我们",
+    "legal": "法律声明",
+    "privacy": "隐私政策",
+    "socialLocale": "zh_CN",
+    "imageLocale": "zh-hans/",
+    "priceCurrency": "CNY",
+    "appStoreUrl": "https://apps.apple.com/cn/app/id6504049425",
+    "contactUrl": "/zh-hans/contact/",
+    "legalUrl": "/zh-hans/legal-notice/",
+    "privacyUrl": "/zh-hans/privacy/",
+    "guideUrl": "/zh-hans/training-guide/",
+    "support": {
+      "heading": "邮件支持",
+      "description": "技术支持、使用疑问及建议。",
+      "action": "发送邮件",
+      "legalLead": "完整联系方式请见"
+    },
+    "publisherDetails": {
+      "lead": "依据以下条款提供服务商信息：",
+      "law": "德国《数字服务法》（DDG）第 5 条",
+      "country": "德国",
+      "phone": "电话",
+      "email": "电子邮件"
+    },
+    "freeFeatures": {
+      "heading": "训练不限量",
+      "intro": "以下功能全部免费。",
+      "items": {
+        "workouts": {
+          "title": "不限训练次数",
+          "description": "没有试用期限，也没有训练次数限制。"
+        },
+        "timers": {
+          "title": "不限自定义计时器数量",
+          "description": "按自己的节奏设置并保存间歇。"
+        },
+        "account": {
+          "title": "无需账户",
+          "description": "下载即可开始训练。"
+        },
+        "offline": {
+          "title": "支持离线使用",
+          "description": "随时随地开练。"
+        },
+        "audio": {
+          "title": "后台音频",
+          "description": "锁屏后也能继续训练。"
+        },
+        "widgets": {
+          "title": "锁屏小组件",
+          "description": "快速打开 i.Timer 或查看最近的活动。"
+        }
+      }
+    },
+    "informationImageAlt": "i.Timer 中的 Tabata 计时界面，显示粉色倒计时圆环、剩余时间和播放控件",
+    "home": {
+      "heroDescription": [
+        "免费的间歇计时器",
+        "适合 HIIT、Tabata 和 EMOM。"
+      ],
+      "featuresHeading": [
+        "练出",
+        "自己的节奏"
+      ],
+      "featuresDescription": "选用预设，也可以保存自己的计时器。无需账户或试用，离线也能练。",
+      "progressHeading": [
+        "看见",
+        "每一点进步"
+      ],
+      "progressDescription": "一眼查看最近一次训练。升级高级版即可查看周、月、年统计，以及以往的训练记录。",
+      "widgetsHeading": "给训练留点时间",
+      "widgetsTitle": "小组件",
+      "widgetsDescription": "从锁屏打开 i.Timer，或在主屏幕查看今日训练。高级版还提供每周概览小组件。",
+      "remindersTitle": "训练提醒",
+      "remindersDescription": "选好想训练的日期和时间。",
+      "premiumHeading": "升级高级版",
+      "premiumDescription": "年度订阅和终身版解锁相同的高级功能。",
+      "viewInStore": "在 App Store 查看",
+      "guideDescription": "了解不同训练方式的原理和节奏。",
+      "pressHeading": "媒体推荐",
+      "finalHeading": "准备好开练了吗？",
+      "featureItems": [
+        "内置 HIIT、Tabata、EMOM 和拳击预设",
+        "自定义运动时长、休息时长和轮数",
+        "锁屏也能听到间歇提示音"
+      ],
+      "premiumBenefits": [
+        "无广告",
+        "详细的训练进度",
+        "自定义声音",
+        "深色及自适应外观",
+        "简洁的专注计时器",
+        "高级小组件",
+        "未来新增的高级功能"
+      ],
+      "plans": [
+        {
+          "name": "年度",
+          "description": "按年订阅"
+        },
+        {
+          "name": "终身版",
+          "description": "一次性购买"
+        }
+      ],
+      "guideItems": {
+        "hiit": {
+          "title": "HIIT",
+          "description": "高强度运动与恢复交替进行。"
+        },
+        "tabata": {
+          "title": "Tabata",
+          "description": "运动 20 秒，休息 10 秒。"
+        },
+        "emom": {
+          "title": "EMOM",
+          "description": "每分钟开始新一轮。"
+        },
+        "interval-training": {
+          "title": "间歇训练",
+          "description": "合理安排运动和恢复时间。"
+        },
+        "boxing": {
+          "title": "拳击训练",
+          "description": "规划每个回合及回合间休息。"
+        }
+      },
+      "faqItems": [
+        {
+          "question": "i.Timer 免费吗？",
+          "answer": "免费，而且可以一直使用。没有试用期限，高级版可按需选购。"
+        },
+        {
+          "question": "i.Timer 支持哪些训练？",
+          "answer": "适用于 HIIT、Tabata、EMOM、拳击、间歇跑、循环训练和其他按时间进行的训练。选择预设即可开始。"
+        },
+        {
+          "question": "可以创建自己的间歇计时器吗？",
+          "answer": "可以。设定运动时长、休息时长和轮数，即可创建和保存任意数量的计时器。"
+        },
+        {
+          "question": "i.Timer 能在后台运行吗？",
+          "answer": "可以。锁屏或切换到其他应用后，计时器仍可继续运行。每个间歇开始和结束时都有提示音。"
+        },
+        {
+          "question": "i.Timer 能离线使用吗？",
+          "answer": "可以。没有网络连接也能完成训练。"
+        },
+        {
+          "question": "需要创建账户吗？",
+          "answer": "不需要。下载 i.Timer 即可开练，无需注册或登录。"
+        },
+        {
+          "question": "i.Timer 高级版包含什么？",
+          "answer": "高级版去除广告，并解锁自定义声音、专注计时器和详细训练统计等功能。"
+        },
+        {
+          "question": "年度订阅和终身版有什么区别？",
+          "answer": "年度版按年订阅，终身版一次性购买。两者解锁的高级功能相同。"
+        }
+      ],
+      "timerAlt": "i.Timer 中的 Tabata 计时界面，显示粉色倒计时圆环、剩余时间和播放控件",
+      "homeAlt": "i.Timer 首页显示最近的训练活动和已保存的计时器",
+      "editorAlt": "创建计时器的界面，设置为运动 30 秒、休息 15 秒、共三组",
+      "progressAlt": "i.Timer 的训练进度页面，显示每周运动与休息时间图表、活跃天数及最佳训练日",
+      "widgetTodayAlt": "今日小组件，显示训练总时长和运动、休息时间条",
+      "widgetWeeklyAlt": "本周小组件，显示训练总时长、活跃天数和每日明细",
+      "guideImageAlt": "侧面拍摄的一名男子在灯光较暗的训练馆里练习打沙袋"
+    }
   }
 }
