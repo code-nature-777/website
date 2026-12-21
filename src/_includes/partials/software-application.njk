@@ -1,0 +1,19 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": {{ site.name | scriptJson | safe }},
+  "url": {{ (site.origin + canonicalPath) | scriptJson | safe }},
+  "description": {{ description | scriptJson | safe }},
+  "operatingSystem": "iOS",
+  "applicationCategory": "HealthApplication",
+  "downloadUrl": {{ site.appStore | scriptJson | safe }},
+  "image": {{ (site.origin + socialImage) | scriptJson | safe }},
+  "inLanguage": {{ lang | scriptJson | safe }},
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>

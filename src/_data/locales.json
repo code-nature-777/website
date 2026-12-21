@@ -1,0 +1,22 @@
+{
+  "en": {
+    "language": "English",
+    "shortLanguage": "EN",
+    "socialLocale": "en_US",
+    "navigationLabel": "Main navigation",
+    "footerLabel": "Footer navigation",
+    "skipLink": "Skip to content",
+    "menuLabel": "Menu",
+    "features": "Features",
+    "guide": "Training Guide",
+    "premium": "Premium",
+    "download": "Download",
+    "appStoreDownload": "Download on the App Store",
+    "contact": "Contact",
+    "legal": "Legal Notice",
+    "privacy": "Privacy",
+    "contactUrl": "/contact.html",
+    "legalUrl": "/contact.html#contacts2-z",
+    "privacyUrl": "https://apps.apple.com/us/app/i-timer-hiit-tabata/id6504049425#privacyHeader"
+  }
+}

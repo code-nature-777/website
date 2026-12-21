@@ -1,0 +1,22 @@
+<header class="site-header" id="menu1-h" data-header>
+  <div class="shell header-inner">
+    {% include "partials/brand.njk" %}
+    <nav class="desktop-nav" id="navbarSupportedContent" aria-label="{{ ui.navigationLabel }}">
+      <a href="{{ homePath }}#features">{{ ui.features }}</a>
+      <a href="{{ homePath }}#training-guide">{{ ui.guide }}</a>
+      <a href="{{ homePath }}#premium">{{ ui.premium }}</a>
+    </nav>
+    <div class="header-actions">
+      <span class="language" title="{{ ui.language }}">{{ ui.shortLanguage }}</span>
+      <a class="button header-download" href="{{ site.appStore }}" aria-label="{{ ui.appStoreDownload }}" data-header-download>{{ ui.download }}</a>
+      <details class="mobile-menu" data-mobile-menu>
+        <summary>{{ ui.menuLabel }}</summary>
+        <nav aria-label="{{ ui.navigationLabel }}">
+          <a href="{{ homePath }}#features">{{ ui.features }}</a>
+          <a href="{{ homePath }}#training-guide">{{ ui.guide }}</a>
+          <a href="{{ homePath }}#premium">{{ ui.premium }}</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
