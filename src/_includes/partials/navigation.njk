@@ -1,0 +1,35 @@
+<header class="site-header" id="menu1-h" data-header>
+  <div class="shell header-inner">
+    {% include "partials/brand.njk" %}
+    <nav class="desktop-nav" id="navbarSupportedContent" aria-label="{{ ui.navigationLabel }}">
+      <a href="{{ homePath }}#free-features">{{ ui.features }}</a>
+      <a href="{{ homePath }}#premium">{{ ui.premium }}</a>
+      <a href="{{ homePath }}#training-guide">{{ ui.guide }}</a>
+      {% if canonicalPath == homePath %}<a href="#faq">{{ ui.faqNav or ui.faq }}</a>{% endif %}
+    </nav>
+    <div class="header-actions">
+      {% if alternates.length > 1 %}
+        {% set languageLabel = ui.languageMenuLabel or ui.language %}
+        <details class="language-menu" data-language-menu>
+          <summary class="language" title="{{ languageLabel }}" aria-label="{{ languageLabel }} ({{ ui.shortLanguage }})">{{ ui.shortLanguage }}</summary>
+          <nav aria-label="{{ languageLabel }}">
+            {% for alternate in alternates %}
+              {% set language = locales[alternate.data.lang] %}
+              <a href="{{ alternate.data.canonicalPath }}" hreflang="{{ alternate.data.lang }}" lang="{{ alternate.data.lang }}"{% if alternate.data.lang == lang %} aria-current="page"{% endif %}>{{ language.language }}</a>
+            {% endfor %}
+          </nav>
+        </details>
+      {% endif %}
+      <a class="button header-download" href="{{ ui.appStoreUrl or site.appStore }}" aria-label="{{ ui.appStoreDownload }}" data-header-download>{{ ui.download }}</a>
+      <details class="mobile-menu" data-mobile-menu>
+        <summary>{{ ui.menuLabel }}</summary>
+        <nav aria-label="{{ ui.navigationLabel }}">
+          <a href="{{ homePath }}#free-features">{{ ui.features }}</a>
+          <a href="{{ homePath }}#premium">{{ ui.premium }}</a>
+          <a href="{{ homePath }}#training-guide">{{ ui.guide }}</a>
+          {% if canonicalPath == homePath %}<a href="#faq">{{ ui.faqNav or ui.faq }}</a>{% endif %}
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>

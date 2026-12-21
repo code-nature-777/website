@@ -1,0 +1,44 @@
+---
+layout: "layouts/information.njk"
+permalink: "/zh-hans/privacy/index.html"
+canonicalPath: "/zh-hans/privacy/"
+title: "隐私政策 – i.Timer"
+description: "了解 i.Timer 应用和网站如何处理本地训练数据、广告、分析、崩溃报告及购买信息，以及如何行使隐私权利。"
+heading: "隐私政策"
+---
+{% set ui = locales[lang] %}
+{# Publication review: verify the released app configuration and applicable disclosures. #}
+<div class="article-body">
+  <p class="policy-updated">最后更新： <time datetime="2026-12-21">2026 年 12 月 21 日</time></p>
+
+  <h2>数据控制者</h2>
+  <p>{{ provider.name }}（{{ provider.businessName }}）是 i.Timer 应用及本网站的数据控制者，地址为{{ ui.publisherDetails.country }} {{ provider.postalCode }} {{ provider.city }}，{{ provider.street }}。你可以通过 <a href="mailto:{{ provider.email }}">{{ provider.email }}</a> 联系我们，完整联系方式见<a href="{{ ui.legalUrl }}">{{ ui.legal }}</a>。</p>
+  <p>我们通过 Gmail 处理你的电子邮件地址、邮件内容及附件，并在解决你的问题或履行法定义务所需的期限内保留通信。有关购买的询问依据《通用数据保护条例》（GDPR）第 6 条第 1 款 b 项处理。回复其他邮件依据 f 项规定的正当利益。履行法定留存义务依据 c 项。请参阅 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
+
+  <h2>网站隐私</h2>
+  <p>本网站由 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> 托管。出于安全考虑，GitHub 会记录访客的 IP 地址。根据 GDPR 第 6 条第 1 款 f 项，提供和保护网站属于我们的正当利益。GitHub 如何处理和保留数据，详见其<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">隐私声明</a>。旧版联系页面使用 <a href="https://fonts.googleblog.com/2022/11/your-privacy-and-google-fonts.html">Google Fonts</a>，Google 会接收你的 IP 地址以加载字体。</p>
+
+  <h2>本地数据存储</h2>
+  <p>i.Timer 会在你的设备上保存自定义计时器、训练历史和设置，以便你使用应用和查看进度。使用这些功能无需账户，处理依据为 GDPR 第 6 条第 1 款 b 项。数据会保留在设备上，直到你在应用内删除支持删除的数据，或卸载应用及其本地数据。如果启用了 iOS 备份，可在设备设置中管理。</p>
+
+  <h2>广告</h2>
+  <p>免费版使用 Google AdMob 展示广告。Google 可能处理 IP 地址、可用的设备或广告标识符、广告互动及诊断数据，用于投放和衡量广告、防范欺诈及运营服务。高级版不显示应用内广告。请参阅 <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google 的数据披露说明</a>及其<a href="https://policies.google.com/technologies/retention">数据保留说明</a>。</p>
+  <p>广告如以 GDPR 第 6 条第 1 款 a 项规定的同意为依据，你可以在 Google 的同意表单中拒绝，也可以联系我们撤回同意。如果 i.Timer 出现在 iOS 的跟踪设置中，你可以在那里单独管理 Apple 的跟踪权限。</p>
+
+  <h2>分析与诊断</h2>
+  <p>我们使用 Google Analytics for Firebase 了解功能的使用情况。Google 会收到使用事件、应用和设备信息以及应用实例标识符。留存期限取决于<a href="https://support.google.com/analytics/answer/7667196?hl=en">我们的 Analytics 设置</a>。</p>
+  <p>Firebase Crashlytics 会向 Google 发送崩溃报告、技术信息和安装标识符，帮助我们修复问题。Google 会在 90 天后开始删除崩溃记录及相关标识符。请参阅 <a href="https://firebase.google.com/support/privacy">Firebase 隐私说明</a>。</p>
+
+  <h2>应用内购买</h2>
+  <p>Apple 根据其<a href="https://www.apple.com/legal/privacy/">隐私政策</a>处理付款、订阅和购买记录。i.Timer 使用 StoreKit 的购买数据解锁和恢复高级版，处理依据是 GDPR 第 6 条第 1 款 b 项。</p>
+
+  <h2>本地通知</h2>
+  <p>启用训练提醒后，i.Timer 会保存你选择的日期和时间，并在设备上安排通知，以提供你要求的功能，处理依据是 GDPR 第 6 条第 1 款 b 项。你可以在应用中删除提醒，也可以在 iOS 设置中修改通知权限。</p>
+
+  <h2>国际数据传输</h2>
+  <p>GitHub、Google 和 Apple 可能在欧洲经济区以外处理数据，包括在美国。各服务商的隐私声明说明了其跨境处理方式。如需了解适用于你的数据的保护措施或索取副本，请联系我们。</p>
+
+  <h2>你的隐私权利</h2>
+  <p>在符合 GDPR 规定的条件下，你可以要求访问、更正、删除数据，限制处理或行使数据可携带权。你可以反对基于正当利益的数据处理，也可以随时撤回同意。撤回不会影响此前处理的合法性。</p>
+  <p>如需行使权利或请求删除数据，请发邮件至 <a href="mailto:{{ provider.email }}">{{ provider.email }}</a>。你也有权向数据保护主管机构投诉。</p>
+</div>

@@ -1,0 +1,28 @@
+{% set ui = locales[lang] %}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ ui.contact }} | {{ site.name }}</title>
+  <link rel="canonical" href="{{ site.origin }}{{ ui.contactUrl }}">
+  <script>
+    const destinations = {
+      {{ ("#" + legacyMenu) | scriptJson | safe }}: {{ (ui.contactUrl + "#menu1-h") | scriptJson | safe }},
+      "#navbarSupportedContent": {{ (ui.contactUrl + "#menu1-h") | scriptJson | safe }},
+      {{ ("#" + legacyProvider) | scriptJson | safe }}: {{ (ui.legalUrl + "#provider-details") | scriptJson | safe }},
+      {{ ("#" + legacyFooter) | scriptJson | safe }}: {{ (ui.contactUrl + "#footer3-p") | scriptJson | safe }}
+    };
+    const destination = new URL(destinations[location.hash] || {{ ui.contactUrl | scriptJson | safe }}, location.origin);
+    destination.search = location.search;
+    location.replace(destination);
+  </script>
+</head>
+<body>
+  <main>
+    <h1>{{ ui.contact }}</h1>
+    <p><a href="{{ ui.contactUrl }}">{{ ui.contact }}</a></p>
+    <p><a href="{{ ui.legalUrl }}#provider-details">{{ ui.legal }}</a></p>
+  </main>
+</body>
+</html>

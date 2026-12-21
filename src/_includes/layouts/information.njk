@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+socialImage: /assets/relaunch/social.jpg
+socialImageWidth: 1200
+socialImageHeight: 630
+---
+<article class="shell information-page" aria-labelledby="information-title">
+  <header class="article-header{% if longHeading %} long-heading{% endif %}">
+    <h1 id="information-title">{{ heading }}</h1>
+    {% if intro %}<p class="article-intro">{{ intro }}</p>{% endif %}
+  </header>
+  {{ content | safe }}
+</article>

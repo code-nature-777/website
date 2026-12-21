@@ -1,0 +1,14 @@
+<div class="article-body">
+  <p>{{ ui.publisherDetails.lead }} <a href="https://www.gesetze-im-internet.de/ddg/__5.html">{{ ui.publisherDetails.law }}</a>{{ ui.sentenceEnd or '.' }}</p>
+  <address id="provider-details">
+    <strong>{{ provider.name }}</strong> · {{ provider.businessName }}<br>
+    {{ provider.street }}<br>
+    {{ provider.postalCode }} {{ provider.city }}<br>
+    {{ ui.publisherDetails.country }}
+  </address>
+  <p>
+    {{ ui.publisherDetails.phone }} <a href="tel:{{ provider.phoneLink }}">{{ provider.phone }}</a><br>
+    {{ ui.publisherDetails.email }} <a href="mailto:{{ provider.email }}">{{ provider.email }}</a>
+  </p>
+  {# Before publishing, verify registration and tax IDs, any regulated activity, and any consumer dispute resolution disclosures that apply. #}
+</div>

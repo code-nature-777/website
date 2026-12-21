@@ -1,0 +1,39 @@
+{% set ui = locales[lang] %}
+{% set alternates = collections.canonicalPages | pageAlternates(canonicalPath, homePath) %}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0e">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <link rel="canonical" href="{{ site.origin }}{{ canonicalPath }}">
+  {% for alternate in alternates %}
+  <link rel="alternate" hreflang="{{ alternate.data.lang }}" href="{{ site.origin }}{{ alternate.data.canonicalPath }}">
+  {% if alternate.data.homePath == '/' %}<link rel="alternate" hreflang="x-default" href="{{ site.origin }}{{ alternate.data.canonicalPath }}">{% endif %}
+  {% endfor %}
+  <link rel="icon" href="/assets/relaunch/itimer-app-icon.png" type="image/png">
+  <meta property="og:type" content="{{ ogType | default('website') }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:locale" content="{{ ui.socialLocale }}">
+  <meta property="og:url" content="{{ site.origin }}{{ canonicalPath }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:image" content="{{ site.origin }}{{ socialImage }}">
+  <meta property="og:image:width" content="{{ socialImageWidth }}">
+  <meta property="og:image:height" content="{{ socialImageHeight }}">
+  <meta property="og:image:alt" content="{{ socialImageAlt or ui.informationImageAlt }}">
+  <link rel="stylesheet" href="/assets/relaunch/site.css">
+  <script src="/assets/relaunch/site.js" defer></script>
+  {% if softwareApplication %}{% include "partials/software-application.njk" %}{% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ ui.skipLink }}</a>
+  {% include "partials/navigation.njk" %}
+  <main id="main">
+    {{ content | safe }}
+  </main>
+  {% include "partials/footer.njk" %}
+</body>
+</html>

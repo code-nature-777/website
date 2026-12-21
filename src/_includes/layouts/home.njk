@@ -1,0 +1,113 @@
+---
+layout: layouts/base.njk
+---
+{% set ui = locales[lang] %}
+{% set home = ui.home %}
+{% set heroHeading = home.heroHeading or locales.en.home.heroHeading %}
+{% from "partials/product.njk" import phone, arrow %}
+
+<section class="hero" id="header14-k" aria-labelledby="hero-title">
+  <div class="shell hero-inner">
+    <div class="hero-copy" id="content10-y">
+      <p class="product-name">{{ site.name }}</p>
+      <h1 id="hero-title"{% if not home.heroHeading %} lang="en"{% endif %}>{{ heroHeading[0] }}<br>{{ heroHeading[1] }}<br><em>{{ heroHeading[2] }}</em></h1>
+      <p class="hero-description">{{ home.heroDescription[0] }}<br class="desktop-break"> {{ home.heroDescription[1] }}</p>
+      <a class="button primary-button" href="{{ ui.appStoreUrl or site.appStore }}" data-hero-download>{{ ui.appStoreDownload }} {{ arrow() }}</a>
+    </div>
+    <div class="device-stage hero-stage" data-scroll-device="hero">
+      {{ phone("timer", home.timerAlt, ui.imageLocale, true) }}
+    </div>
+  </div>
+</section>
+
+{% include "partials/free-features.njk" %}
+
+<section class="features-panel" id="features" aria-labelledby="features1-o">
+  <div class="features-inner">
+    <div class="device-stage features-stage" data-reveal="product">
+      {{ phone("home", home.homeAlt, ui.imageLocale) }}
+      {{ phone("editor", home.editorAlt, ui.imageLocale) }}
+    </div>
+    <div class="feature-copy">
+      <h2 id="features1-o" data-reveal="heading">{{ home.featuresHeading[0] }}<br class="desktop-break"> {{ home.featuresHeading[1] }}</h2>
+      <p data-reveal="copy">{{ home.featuresDescription }}</p>
+      <ul class="feature-list" data-reveal="detail">
+      {% for item in home.featureItems %}<li>{{ item }}</li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="shell progress-section" id="progress" aria-labelledby="progress-title">
+  <div class="progress-copy">
+    <h2 id="progress-title" data-reveal="heading">{{ home.progressHeading[0] }}<br class="desktop-break"> {{ home.progressHeading[1] }}</h2>
+    <p data-reveal="copy">{{ home.progressDescription }}</p>
+  </div>
+  <div class="device-stage progress-stage" data-reveal="product" data-scroll-device>
+    {{ phone("progress", home.progressAlt, ui.imageLocale) }}
+  </div>
+</section>
+
+<section class="shell section-rule widgets-section" id="widgets" aria-labelledby="widgets-title">
+  <div>
+    <h2 id="widgets-title" data-reveal="heading">{{ home.widgetsHeading }}</h2>
+    <div class="widget-copy" data-reveal="detail">
+      <div>
+        <h3>{{ home.widgetsTitle }}</h3>
+        <p>{{ home.widgetsDescription }}</p>
+      </div>
+      <div>
+        <h3>{{ home.remindersTitle }}</h3>
+        <p>{{ home.remindersDescription }}</p>
+      </div>
+    </div>
+  </div>
+  <div class="widget-images" data-reveal="product">
+    <img src="/assets/relaunch/widget-today.png" width="480" height="480" loading="lazy" decoding="async" alt="{{ home.widgetTodayAlt }}">
+    <img src="/assets/relaunch/widget-weekly.png" width="1032" height="480" loading="lazy" decoding="async" alt="{{ home.widgetWeeklyAlt }}">
+  </div>
+</section>
+
+<section class="shell section-rule split-section premium-section" id="premium" aria-labelledby="premium-title">
+  <h2 id="premium-title" data-reveal="heading">{{ home.premiumHeading }}</h2>
+  <ul class="premium-benefits" data-reveal="copy" role="list">
+      {% for item in home.premiumBenefits %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  <div class="premium-purchase" data-reveal="detail">
+    <ul class="plan-list">
+      {% for plan in home.plans %}<li><span>{{ plan.name }}</span><span>{{ plan.description }}</span></li>{% endfor %}
+    </ul>
+    <p>{{ home.premiumDescription }}</p>
+    <a class="text-link" href="{{ ui.appStoreUrl or site.appStore }}">{{ home.viewInStore }} {{ arrow() }}</a>
+  </div>
+</section>
+
+{% include "partials/training-guide.njk" %}
+
+<section class="shell section-rule split-section press-section" aria-labelledby="press-title">
+  <h2 id="press-title" data-reveal="heading">{{ home.pressHeading }}</h2>
+  <ul class="press-list" data-reveal="detail">
+    <li><a href="https://fragfitty.de/artikel/tabata-training-schnell-effektiv-kostenguenstig">Frag Fitty {{ arrow() }}</a></li>
+    <li><a href="https://mwm.ai/apps/i-timer-hiit-interval-timer/6504049425">MWM {{ arrow() }}</a></li>
+    <li><a href="https://mergeek.com/latest/BkQR6WyRk6XmrX1e">mergeek {{ arrow() }}</a></li>
+  </ul>
+</section>
+
+<section class="shell section-rule split-section faq-section" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title" data-reveal="heading">{{ ui.faq }}</h2>
+  <div class="faq-list" data-reveal="detail">
+    {% for item in home.faqItems %}
+    <details>
+      <summary>{{ item.question }}</summary>
+      <p>{{ item.answer }}</p>
+    </details>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="shell section-rule final-cta" aria-labelledby="final-title">
+  <div>
+    <h2 id="final-title" data-reveal="heading">{{ home.finalHeading }}</h2>
+    <a class="button primary-button" href="{{ ui.appStoreUrl or site.appStore }}" data-reveal="copy">{{ ui.appStoreDownload }} {{ arrow() }}</a>
+  </div>
+</section>

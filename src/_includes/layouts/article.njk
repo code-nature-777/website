@@ -1,0 +1,48 @@
+---
+layout: layouts/base.njk
+ogType: article
+---
+{% set ui = locales[lang] %}
+{% from "partials/product.njk" import arrow %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {{ (site.origin + canonicalPath) | scriptJson | safe }},
+  "headline": {{ heading | scriptJson | safe }},
+  "description": {{ description | scriptJson | safe }},
+  "image": {{ (site.origin + socialImage) | scriptJson | safe }},
+  "inLanguage": {{ lang | scriptJson | safe }},
+  "publisher": {
+    "@type": "Person",
+    "name": {{ provider.name | scriptJson | safe }},
+    "url": {{ (site.origin + ui.legalUrl) | scriptJson | safe }}
+  }
+}
+</script>
+
+<article class="training-article" aria-labelledby="article-title">
+  <header class="shell article-header">
+    <a class="article-back" href="{{ ui.guideUrl or (homePath + 'training-guide/') }}"><span aria-hidden="true">←</span> {{ ui.guide }}</a>
+    <h1 id="article-title">{{ heading }}</h1>
+    <p class="article-intro">{{ intro }}</p>
+  </header>
+
+  <div class="shell article-image">
+    <img src="{{ socialImage }}"
+      {% if articleImageSmall %}srcset="{{ articleImageSmall.url }} {{ articleImageSmall.width }}w, {{ socialImage }} {{ socialImageWidth }}w"
+      sizes="(max-width: 970px) 90vw, (max-width: 1410px) 88vw, 1240px"{% endif %}
+      width="{{ socialImageWidth }}" height="{{ socialImageHeight }}"
+      fetchpriority="high" decoding="async" alt="{{ socialImageAlt }}">
+  </div>
+
+  <div class="shell article-flow">
+    <div class="article-body">
+      {{ content | safe }}
+    </div>
+
+    {% if appCta %}
+    <a class="button primary-button article-download" href="{{ ui.appStoreUrl or site.appStore }}">{{ ui.appStoreDownload }} {{ arrow() }}</a>
+    {% endif %}
+  </div>
+</article>

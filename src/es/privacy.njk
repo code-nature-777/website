@@ -1,0 +1,45 @@
+---
+layout: "layouts/information.njk"
+permalink: "/es/privacy/index.html"
+canonicalPath: "/es/privacy/"
+title: "Política de privacidad – i.Timer"
+description: "Conoce cómo i.Timer y su web tratan los datos locales, la publicidad, los análisis, los informes de fallos y las compras, y cómo ejercer tus derechos."
+heading: "Política de privacidad"
+longHeading: true
+---
+{% set ui = locales[lang] %}
+{# Publication review: verify the released app configuration and applicable disclosures. #}
+<div class="article-body">
+  <p class="policy-updated">Última actualización: <time datetime="2026-12-21">21 de diciembre de 2026</time></p>
+
+  <h2>Responsable del tratamiento</h2>
+  <p>{{ provider.name }} ({{ provider.businessName }}), {{ provider.street }}, {{ provider.postalCode }} {{ provider.city }}, {{ ui.publisherDetails.country }}, es el responsable del tratamiento de i.Timer y este sitio web. Escribe a <a href="mailto:{{ provider.email }}">{{ provider.email }}</a> o consulta el <a href="{{ ui.legalUrl }}">{{ ui.legal }}</a> para ver los datos de contacto.</p>
+  <p>Usamos Gmail para gestionar tu dirección de correo, mensaje y archivos adjuntos. Conservamos la correspondencia el tiempo necesario para resolver tu consulta o cumplir nuestras obligaciones legales. Las bases son el artículo 6.1.b del RGPD para consultas sobre compras, el artículo 6.1.f para nuestro interés legítimo en responder otros mensajes y el artículo 6.1.c para la conservación obligatoria. Consulta la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p>
+
+  <h2>Privacidad en el sitio web</h2>
+  <p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> aloja esta web y registra las IP de los visitantes por seguridad. Nuestro interés legítimo en ofrecer y proteger el sitio es la base en virtud del artículo 6.1.f del RGPD. La <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad de GitHub</a> explica el tratamiento y la conservación. En las antiguas páginas de contacto, <a href="https://fonts.googleblog.com/2022/11/your-privacy-and-google-fonts.html">Google Fonts</a> recibe tu IP para cargar las fuentes.</p>
+
+  <h2>Almacenamiento local</h2>
+  <p>i.Timer guarda en tu dispositivo los temporizadores personalizados, el historial de entrenamientos y los ajustes para que puedas usar la app y consultar tu progreso. Puedes usarlos sin cuenta. La base para ofrecer estas funciones es el artículo 6.1.b del RGPD. Los datos se mantienen en el dispositivo hasta que los borres, cuando la app lo permita, o elimines la app y sus datos locales. Si tienes activadas las copias de iOS, puedes gestionarlas en los ajustes del dispositivo.</p>
+
+  <h2>Publicidad</h2>
+  <p>La versión gratuita muestra anuncios de Google AdMob. Google puede tratar direcciones IP, identificadores disponibles de dispositivos o publicidad, interacciones con anuncios y datos de diagnóstico para publicar y medir anuncios, prevenir el fraude y prestar el servicio. Premium elimina los anuncios de la app. Consulta la <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">información de Google sobre datos</a> y los <a href="https://policies.google.com/technologies/retention">criterios de conservación</a>.</p>
+  <p>Cuando la publicidad se basa en el consentimiento conforme al artículo 6.1.a del RGPD, puedes rechazarla en el formulario de Google o contactar con nosotros para retirar el consentimiento. Si i.Timer figura en los ajustes de seguimiento de iOS, puedes gestionar por separado el permiso de Apple.</p>
+
+  <h2>Análisis y diagnóstico</h2>
+  <p>Usamos Google Analytics para Firebase para saber cómo se usan las funciones. Google recibe eventos de uso, datos de la app y el dispositivo e identificadores de instancia. La conservación depende de <a href="https://support.google.com/analytics/answer/7667196?hl=en">nuestra configuración de Analytics</a>.</p>
+  <p>Firebase Crashlytics envía a Google informes de fallos, detalles técnicos e identificadores de instalación para que podamos corregir problemas. Google empieza a eliminar los registros de fallos y los identificadores asociados a los 90 días. Consulta la <a href="https://firebase.google.com/support/privacy">información de privacidad de Firebase</a>.</p>
+
+  <h2>Compras dentro de la app</h2>
+  <p>Apple gestiona los pagos, las suscripciones y los registros de compra según su <a href="https://www.apple.com/legal/privacy/">política de privacidad</a>. i.Timer usa datos de compra de StoreKit para desbloquear y restaurar Premium, en virtud del artículo 6.1.b del RGPD.</p>
+
+  <h2>Notificaciones locales</h2>
+  <p>Si activas los recordatorios, i.Timer guarda los días y las horas seleccionados y programa las notificaciones en tu dispositivo para ofrecerte esa función, conforme al artículo 6.1.b del RGPD. Puedes eliminar los recordatorios en la app o modificar el permiso en los ajustes de iOS.</p>
+
+  <h2>Transferencias internacionales</h2>
+  <p>GitHub, Google y Apple pueden tratar datos fuera del Espacio Económico Europeo, incluidos Estados Unidos. Sus avisos de privacidad explican el tratamiento internacional. Contacta con nosotros para conocer las garantías aplicables a tus datos o solicitar una copia.</p>
+
+  <h2>Tus derechos</h2>
+  <p>En las condiciones previstas en el RGPD, puedes pedir acceso a tus datos, rectificación, supresión, limitación del tratamiento o portabilidad. Puedes oponerte al tratamiento basado en intereses legítimos y retirar tu consentimiento en cualquier momento. La retirada no afecta a la licitud del tratamiento anterior.</p>
+  <p>Para ejercer tus derechos o solicitar la supresión, escribe a <a href="mailto:{{ provider.email }}">{{ provider.email }}</a>. También tienes derecho a presentar una reclamación ante una autoridad de protección de datos.</p>
+</div>
