@@ -1,0 +1,82 @@
+name: Deploy i.Timer to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      restore_previous_site:
+        description: Restore the static production site from before the Eleventy relaunch
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  queue: max
+
+env:
+  PRE_RELAUNCH_SHA: 3a29a95ea720c1351126261d1e2de97f815712de
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        if: github.event_name != 'workflow_dispatch' || !inputs.restore_previous_site
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Build and verify Eleventy output
+        if: github.event_name != 'workflow_dispatch' || !inputs.restore_previous_site
+        env:
+          NODE_ENV: production
+        run: |
+          npm ci --include=dev
+          npm run build
+          node scripts/check-pages.mjs
+
+      - uses: actions/checkout@v7
+        if: github.event_name == 'workflow_dispatch' && inputs.restore_previous_site
+        with:
+          ref: ${{ env.PRE_RELAUNCH_SHA }}
+          path: previous-production
+          persist-credentials: false
+      - name: Verify the previous production site and package it for rollback
+        if: github.event_name == 'workflow_dispatch' && inputs.restore_previous_site
+        shell: bash
+        run: |
+          test "$(git -C previous-production rev-parse HEAD)" = "$PRE_RELAUNCH_SHA"
+          mkdir _site
+          git -C previous-production archive HEAD | tar -xf - -C _site
+          for file in index.html contact.html kontakt.html robots.txt app-ads.txt; do
+            test -s "_site/$file"
+          done
+          cmp CNAME _site/CNAME
+
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: _site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

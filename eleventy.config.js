@@ -10,7 +10,7 @@ module.exports = function (eleventyConfig) {
     return pages.filter(({ data }) => data.canonicalPath === data.homePath + relativePath);
   });
 
-  for (const file of ["CNAME", "app-ads.txt", "robots.txt", "contact.html", "kontakt.html"]) {
+  for (const file of ["CNAME", "app-ads.txt", "robots.txt"]) {
     eleventyConfig.addPassthroughCopy(file);
   }
 

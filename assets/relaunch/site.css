@@ -532,6 +532,7 @@ summary::-webkit-details-marker { display: none; }
 }
 
 @media (max-width: 350px) {
+  .guide-section:lang(de) { grid-template-columns: minmax(0, 1fr); }
   :root { --gutter: 17px; }
   .header-actions { gap: 7px; }
   .brand { gap: 6px; }
