@@ -1,7 +1,7 @@
-{% macro phone(image, alt, priority = false) %}
+{% macro phone(image, alt, imageLocale, priority = false) %}
   <div class="phone">
     <div class="phone-glass">
-      <img src="/assets/relaunch/{{ image }}.jpg" width="607" height="1320" alt="{{ alt }}"
+      <img src="/assets/relaunch/{{ imageLocale }}{{ image }}.jpg" width="607" height="1320" alt="{{ alt }}"
         {% if priority %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
       <span class="phone-camera" aria-hidden="true"></span>
     </div>

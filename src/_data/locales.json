@@ -2,12 +2,43 @@
   "en": {
     "language": "English",
     "shortLanguage": "EN",
+    "languageLinks": { "de": "Switch to German" },
     "socialLocale": "en_US",
     "navigationLabel": "Main navigation",
     "footerLabel": "Footer navigation",
     "skipLink": "Skip to content",
     "menuLabel": "Menu",
     "features": "Features",
+    "freeFeatures": {
+      "heading": "Train without limits.",
+      "intro": "All these features are included for free.",
+      "items": {
+        "workouts": {
+          "title": "Unlimited workouts",
+          "description": "No trial period. No workout limits."
+        },
+        "timers": {
+          "title": "Unlimited custom timers",
+          "description": "Create and save your own intervals."
+        },
+        "account": {
+          "title": "No account required",
+          "description": "Just download and start training."
+        },
+        "offline": {
+          "title": "Works offline",
+          "description": "Train anywhere, anytime."
+        },
+        "audio": {
+          "title": "Background audio",
+          "description": "Keep training with your screen locked."
+        },
+        "widgets": {
+          "title": "Lock Screen widgets",
+          "description": "Quick access to i.Timer and your latest activity."
+        }
+      }
+    },
     "guide": "Training Guide",
     "premium": "Premium",
     "download": "Download",
@@ -15,8 +46,328 @@
     "contact": "Contact",
     "legal": "Legal Notice",
     "privacy": "Privacy",
-    "contactUrl": "/contact.html",
-    "legalUrl": "/contact.html#contacts2-z",
-    "privacyUrl": "https://apps.apple.com/us/app/i-timer-hiit-tabata/id6504049425#privacyHeader"
+    "contactUrl": "/contact/",
+    "legalUrl": "/legal-notice/",
+    "privacyUrl": "/privacy/",
+    "home": {
+      "heroHeading": [
+        "Ready.",
+        "Set.",
+        "Train."
+      ],
+      "heroDescription": [
+        "Your free interval timer for HIIT,",
+        "Tabata and EMOM."
+      ],
+      "featuresHeading": [
+        "Set your",
+        "own pace."
+      ],
+      "progressHeading": [
+        "See your",
+        "progress."
+      ],
+      "featuresDescription": "Start with a preset or save your own workout timer. Train offline, with no account and no trial period.",
+      "progressDescription": "See your latest workout at a glance. With Premium, explore your weekly, monthly and yearly training statistics and revisit past workouts.",
+      "widgetsHeading": "Make time to train.",
+      "widgetsTitle": "Widgets",
+      "widgetsDescription": "Open i.Timer from your Lock Screen or see today’s training on your Home Screen. Premium adds a weekly summary widget.",
+      "remindersTitle": "Training reminders",
+      "remindersDescription": "Choose the days and times you want to train.",
+      "premiumHeading": "Go Premium.",
+      "premiumDescription": "Annual and Lifetime unlock the same Premium features.",
+      "viewInStore": "View in the App Store",
+      "guideDescription": "Learn the formats behind your workouts.",
+      "pressHeading": "Featured on",
+      "finalHeading": "Ready to train?",
+      "timerAlt": "i.Timer running a Tabata workout with a pink countdown ring, remaining time and playback controls",
+      "homeAlt": "i.Timer home screen with the latest activity and a list of saved workout timers",
+      "editorAlt": "New timer editor with 30 seconds of work, 15 seconds of rest and three sets",
+      "progressAlt": "i.Timer Progress screen showing a weekly chart of active and rest time, active days and the best day",
+      "widgetTodayAlt": "Today widget with total training time and a bar showing active and rest time",
+      "widgetWeeklyAlt": "This week widget with total training time, active days and a daily breakdown",
+      "guideImageAlt": "Side view of a man striking a heavy boxing bag in a dimly lit gym",
+      "featureItems": [
+        "Presets for HIIT, Tabata, EMOM and boxing rounds",
+        "Custom work time, rest time and number of rounds",
+        "Audio cues that play while your screen is locked"
+      ],
+      "premiumBenefits": [
+        "Ad-free training",
+        "Detailed training statistics",
+        "Custom sounds",
+        "Dark & adaptive appearance",
+        "Minimalist focus timer",
+        "Premium widgets",
+        "Future Premium features"
+      ],
+      "plans": [
+        {
+          "name": "Annual",
+          "description": "Yearly subscription"
+        },
+        {
+          "name": "Lifetime",
+          "description": "One-time purchase"
+        }
+      ],
+      "guideItems": {
+        "hiit": {
+          "title": "HIIT",
+          "description": "High-intensity intervals and recovery."
+        },
+        "tabata": {
+          "title": "Tabata",
+          "description": "The 20-second work, 10-second rest format."
+        },
+        "emom": {
+          "title": "EMOM",
+          "description": "Start a new round every minute."
+        },
+        "interval-training": {
+          "title": "Interval Training",
+          "description": "How work and rest fit together."
+        },
+        "boxing": {
+          "title": "Boxing Training",
+          "description": "Structure your rounds and recovery intervals."
+        }
+      },
+      "faqItems": [
+        {
+          "question": "Is i.Timer free?",
+          "answer": "Yes. You can use i.Timer for free for as long as you like. There’s no trial period, and Premium is entirely optional."
+        },
+        {
+          "question": "What types of workouts does i.Timer support?",
+          "answer": "i.Timer is designed for HIIT, Tabata, EMOM, boxing, interval running, circuit training and other time-based workouts. Ready-to-use presets help you get started right away."
+        },
+        {
+          "question": "Can I create my own interval timers?",
+          "answer": "Yes. You can create and save unlimited custom timers by setting your work time, rest time and number of rounds."
+        },
+        {
+          "question": "Does i.Timer work in the background?",
+          "answer": "Yes. Your timer can continue running when your screen is locked or you switch to another app. Audio cues let you know when each interval begins and ends."
+        },
+        {
+          "question": "Does i.Timer work offline?",
+          "answer": "Yes. You can run your workouts without an internet connection."
+        },
+        {
+          "question": "Do I need to create an account?",
+          "answer": "No. Simply download i.Timer and start training. No registration or sign-in required."
+        },
+        {
+          "question": "What do I get with i.Timer Premium?",
+          "answer": "Premium removes ads and unlocks additional features, including customizable sounds, the minimalist timer and detailed training statistics."
+        },
+        {
+          "question": "What’s the difference between Annual and Lifetime?",
+          "answer": "Annual is a yearly subscription, while Lifetime is a one-time purchase. Both unlock the same Premium features."
+        }
+      ]
+    },
+    "faq": "FAQ",
+    "imageLocale": "",
+    "priceCurrency": "USD",
+    "support": {
+      "heading": "Email support",
+      "description": "Technical support, questions and suggestions.",
+      "action": "Send an email",
+      "legalLead": "For our full contact details, see the"
+    },
+    "publisherDetails": {
+      "lead": "Provider information under",
+      "law": "Section 5 of Germany’s Digitale-Dienste-Gesetz (DDG)",
+      "country": "Germany",
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "informationImageAlt": "i.Timer running a Tabata workout on an iPhone"
+  },
+  "de": {
+    "language": "Deutsch",
+    "shortLanguage": "DE",
+    "languageLinks": { "en": "Auf Englisch wechseln" },
+    "socialLocale": "de_DE",
+    "navigationLabel": "Hauptnavigation",
+    "footerLabel": "Links in der Fußzeile",
+    "skipLink": "Zum Inhalt springen",
+    "menuLabel": "Menü",
+    "features": "Funktionen",
+    "guide": "Trainingsguide",
+    "faq": "FAQ",
+    "premium": "Premium",
+    "download": "Laden",
+    "appStoreDownload": "Im App Store laden",
+    "contact": "Kontakt",
+    "legal": "Impressum",
+    "privacy": "Datenschutz",
+    "contactUrl": "/de/contact/",
+    "legalUrl": "/de/legal-notice/",
+    "privacyUrl": "/de/privacy/",
+    "guideUrl": "/de/training-guide/",
+    "appStoreUrl": "https://apps.apple.com/de/app/id6504049425",
+    "imageLocale": "de/",
+    "priceCurrency": "EUR",
+    "freeFeatures": {
+      "heading": "Trainiere ohne Limits.",
+      "intro": "Diese Funktionen sind kostenlos.",
+      "items": {
+        "workouts": {
+          "title": "Unbegrenzt trainieren",
+          "description": "Dauerhaft kostenlos, ohne Trainingslimit."
+        },
+        "timers": {
+          "title": "Unbegrenzt eigene Timer",
+          "description": "Erstelle und speichere deine eigenen Intervalle."
+        },
+        "account": {
+          "title": "Kein Konto nötig",
+          "description": "App laden und direkt loslegen."
+        },
+        "offline": {
+          "title": "Funktioniert offline",
+          "description": "Trainiere jederzeit und überall."
+        },
+        "audio": {
+          "title": "Audio im Hintergrund",
+          "description": "Trainiere auch bei gesperrtem Bildschirm weiter."
+        },
+        "widgets": {
+          "title": "Sperrbildschirm-Widgets",
+          "description": "Schnellzugriff auf i.Timer und deine letzte Aktivität."
+        }
+      }
+    },
+    "home": {
+      "heroDescription": [
+        "Dein kostenloser Intervalltimer",
+        "für HIIT, Tabata und EMOM."
+      ],
+      "timerAlt": "i.Timer zeigt ein laufendes Tabata-Training mit pinkem Countdown-Ring, Restzeit und Bedienelementen",
+      "featuresHeading": [
+        "Dein",
+        "Tempo."
+      ],
+      "featuresDescription": "Starte mit einer Vorlage oder speichere deinen eigenen Timer. Trainiere offline, ohne Konto und dauerhaft kostenlos.",
+      "featureItems": [
+        "Vorlagen für HIIT, Tabata, EMOM und Boxrunden",
+        "Eigene Aktivitätszeiten, Pausen und Rundenzahlen",
+        "Signaltöne auch bei gesperrtem Bildschirm"
+      ],
+      "homeAlt": "Die Startansicht von i.Timer mit der letzten Aktivität und einer Liste gespeicherter Timer",
+      "editorAlt": "Ansicht zum Erstellen eines Timers mit 30 Sekunden Aktivitätszeit, 15 Sekunden Pause und drei Sätzen",
+      "progressHeading": [
+        "Dein",
+        "Fortschritt."
+      ],
+      "progressDescription": "Dein letztes Training auf einen Blick. Mit Premium siehst du Wochen-, Monats- und Jahresstatistiken und kannst frühere Einheiten ansehen.",
+      "progressAlt": "Trainingsfortschritt in i.Timer mit einem Wochendiagramm für Aktivitäts- und Pausenzeiten, aktiven Tagen und dem besten Tag",
+      "widgetsHeading": "Zeit fürs Training.",
+      "widgetsTitle": "Widgets",
+      "widgetsDescription": "Öffne i.Timer direkt vom Sperrbildschirm aus oder sieh dein heutiges Training auf dem Home-Bildschirm. Mit Premium bekommst du auch ein Widget für die Wochenübersicht.",
+      "remindersTitle": "Trainingserinnerungen",
+      "remindersDescription": "Wähle die Tage und Uhrzeiten, an denen du trainieren möchtest.",
+      "widgetTodayAlt": "Tages-Widget mit der gesamten Trainingszeit und einem Balken für Aktivitäts- und Pausenzeiten",
+      "widgetWeeklyAlt": "Wochen-Widget mit der gesamten Trainingszeit, aktiven Tagen und einer Übersicht nach Wochentagen",
+      "premiumHeading": "Hol dir Premium.",
+      "premiumBenefits": [
+        "Training ohne Werbung",
+        "Detaillierter Trainingsfortschritt",
+        "Individuelle Sounds",
+        "Dunkles und adaptives Design",
+        "Minimalistischer Fokus-Timer",
+        "Premium-Widgets",
+        "Künftige Premium-Funktionen"
+      ],
+      "plans": [
+        {
+          "name": "Jahresabo",
+          "description": "Jährliche Zahlung"
+        },
+        {
+          "name": "Lifetime",
+          "description": "Einmaliger Kauf"
+        }
+      ],
+      "premiumDescription": "Jahresabo und Lifetime schalten dieselben Premium-Funktionen frei.",
+      "viewInStore": "Im App Store ansehen",
+      "guideDescription": "Lerne die Trainingsmethoden hinter deinen Workouts kennen.",
+      "guideImageAlt": "Seitenansicht eines Mannes beim Training am Boxsack in einer dunkel beleuchteten Sporthalle",
+      "guideItems": {
+        "hiit": {
+          "title": "HIIT",
+          "description": "Intensive Intervalle und Erholung."
+        },
+        "tabata": {
+          "title": "Tabata",
+          "description": "20 Sekunden Training, 10 Sekunden Pause."
+        },
+        "emom": {
+          "title": "EMOM",
+          "description": "Jede Minute beginnt eine neue Runde."
+        },
+        "interval-training": {
+          "title": "Intervalltraining",
+          "description": "Belastung und Pausen sinnvoll kombinieren."
+        },
+        "boxing": {
+          "title": "Boxtraining",
+          "description": "Plane deine Boxrunden und Pausen."
+        }
+      },
+      "pressHeading": "Bekannt aus",
+      "faqItems": [
+        {
+          "question": "Ist i.Timer kostenlos?",
+          "answer": "Ja. Du kannst i.Timer dauerhaft kostenlos nutzen. Es gibt keine zeitlich begrenzte Testphase. Premium ist optional."
+        },
+        {
+          "question": "Für welche Workouts eignet sich i.Timer?",
+          "answer": "i.Timer eignet sich für HIIT, Tabata, EMOM, Boxen, Intervallläufe, Zirkeltraining und andere zeitbasierte Workouts. Mit den fertigen Vorlagen kannst du direkt loslegen."
+        },
+        {
+          "question": "Kann ich eigene Intervalltimer erstellen?",
+          "answer": "Ja. Stelle Aktivitätszeit, Pause und Rundenzahl ein und speichere so viele eigene Timer, wie du möchtest."
+        },
+        {
+          "question": "Läuft i.Timer im Hintergrund weiter?",
+          "answer": "Ja. Dein Timer kann weiterlaufen, wenn der Bildschirm gesperrt ist oder du zu einer anderen App wechselst. Signaltöne zeigen dir, wann ein Intervall beginnt und endet."
+        },
+        {
+          "question": "Funktioniert i.Timer offline?",
+          "answer": "Ja. Du kannst ohne Internetverbindung trainieren."
+        },
+        {
+          "question": "Brauche ich ein Konto?",
+          "answer": "Nein. Lade i.Timer herunter und leg direkt los. Du brauchst weder eine Registrierung noch eine Anmeldung."
+        },
+        {
+          "question": "Was bringt mir i.Timer Premium?",
+          "answer": "Premium entfernt Werbung und schaltet zusätzliche Funktionen frei, darunter individuelle Sounds, den minimalistischen Fokus-Timer und detaillierte Trainingsstatistiken."
+        },
+        {
+          "question": "Was ist der Unterschied zwischen Jahresabo und Lifetime?",
+          "answer": "Das Jahresabo wird jährlich bezahlt. Lifetime ist ein einmaliger Kauf. Beide schalten dieselben Premium-Funktionen frei."
+        }
+      ],
+      "finalHeading": "Bereit fürs Training?"
+    },
+    "support": {
+      "heading": "Support per E-Mail",
+      "description": "Technische Hilfe, Fragen und Anregungen.",
+      "action": "E-Mail schreiben",
+      "legalLead": "Alle Kontaktdaten findest du im"
+    },
+    "publisherDetails": {
+      "lead": "Angaben gemäß",
+      "law": "§ 5 Digitale-Dienste-Gesetz (DDG)",
+      "country": "Deutschland",
+      "phone": "Telefon",
+      "email": "E-Mail"
+    },
+    "informationImageAlt": "i.Timer mit einem laufenden Tabata-Training auf einem iPhone"
   }
 }

@@ -36,26 +36,71 @@ if (menu) {
 }
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-if (!reduceMotion.matches && "IntersectionObserver" in window && "animate" in Element.prototype) {
-  const revealObserver = new IntersectionObserver((entries) => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      revealObserver.unobserve(entry.target);
-      if (reduceMotion.matches) continue;
+if (!reduceMotion.matches && "IntersectionObserver" in window) {
+  const activeDevices = new Map();
+  let frame = 0;
 
-      entry.target.animate([
-        { opacity: 0.62, transform: "translateY(12px)" },
-        { opacity: 1, transform: "translateY(0)" }
-      ], { duration: 460, easing: "cubic-bezier(.2,.65,.3,1)" });
+  function updateDevices() {
+    frame = 0;
+    for (const [device, state] of activeDevices) {
+      // Keep advancing through the first entrance when the user reverses direction.
+      state.progress = Math.max(state.progress, Math.min(1, (window.scrollY - state.start) / state.distance));
+      if (state.progress === 1) {
+        device.style.removeProperty("--device-offset");
+        activeDevices.delete(device);
+        continue;
+      }
+
+      const offset = device.dataset.scrollDevice === "hero"
+        ? -Math.sin(state.progress * Math.PI)
+        : (1 - state.progress) ** 2;
+      device.style.setProperty("--device-offset", offset.toFixed(3));
     }
-  }, { threshold: 0.12 });
 
-  for (const item of document.querySelectorAll("[data-reveal]")) {
-    if (item.getBoundingClientRect().top >= window.innerHeight) revealObserver.observe(item);
+    if (!activeDevices.size) window.removeEventListener("scroll", scheduleDeviceUpdate);
   }
 
-  document.querySelector(".hero-stage")?.animate([
-    { opacity: 0.72, transform: "translateY(9px)" },
-    { opacity: 1, transform: "translateY(0)" }
-  ], { duration: 430, easing: "ease-out" });
+  function scheduleDeviceUpdate() {
+    if (!frame) frame = requestAnimationFrame(updateDevices);
+  }
+
+  const entranceObserver = new IntersectionObserver((entries) => {
+    if (reduceMotion.matches) return;
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      entranceObserver.unobserve(target);
+      if (target.dataset.entrance === "waiting") target.dataset.entrance = "visible";
+      if (!target.hasAttribute("data-scroll-device")) continue;
+
+      activeDevices.set(target, {
+        start: window.scrollY,
+        distance: Math.max(220, window.innerHeight * 0.42),
+        progress: 0
+      });
+      window.addEventListener("scroll", scheduleDeviceUpdate, { passive: true });
+      scheduleDeviceUpdate();
+    }
+  }, { rootMargin: "0px 0px -32px 0px" });
+
+  for (const item of document.querySelectorAll("[data-reveal], [data-scroll-device]")) {
+    if (item.hasAttribute("data-reveal") && item.getBoundingClientRect().top >= window.innerHeight) {
+      item.dataset.entrance = "waiting";
+    }
+    if (item.dataset.entrance === "waiting" || item.hasAttribute("data-scroll-device")) {
+      entranceObserver.observe(item);
+    }
+  }
+
+  const hero = document.querySelector(".hero-stage");
+  if (hero && hero.getBoundingClientRect().bottom > 0) hero.dataset.entrance = "hero";
+
+  reduceMotion.addEventListener("change", (event) => {
+    if (!event.matches) return;
+    entranceObserver.disconnect();
+    cancelAnimationFrame(frame);
+    window.removeEventListener("scroll", scheduleDeviceUpdate);
+    for (const device of activeDevices.keys()) device.style.removeProperty("--device-offset");
+    activeDevices.clear();
+    for (const item of document.querySelectorAll("[data-entrance]")) delete item.dataset.entrance;
+  });
 }

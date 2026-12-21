@@ -1,0 +1,19 @@
+<section class="shell section-rule split-section guide-section" id="training-guide" aria-labelledby="guide-title">
+  <div>
+    {% if guideIndex %}<h1 id="guide-title">{{ ui.guide }}</h1>{% else %}<h2 id="guide-title" data-reveal="heading">{{ ui.guide }}</h2>{% endif %}
+    <p data-reveal="copy">{{ home.guideDescription }}</p>
+    <img class="guide-photo" data-reveal="product"
+         src="/assets/relaunch/boxing-training.jpg"
+         srcset="/assets/relaunch/boxing-training-640.jpg 640w, /assets/relaunch/boxing-training.jpg 1120w"
+         sizes="(max-width: 680px) 92vw, (max-width: 1400px) 40vw, 510px"
+         width="1120" height="630" loading="lazy" decoding="async"
+         alt="{{ home.guideImageAlt }}">
+  </div>
+  <dl class="guide-list" data-reveal="detail">
+    <div id="hiit-guide"><dt><a href="{{ homePath }}training-guide/hiit/">{{ home.guideItems["hiit"].title }}</a></dt><dd>{{ home.guideItems["hiit"].description }} {{ arrow() }}</dd></div>
+    <div id="hiit-protocols"><dt><a href="{{ homePath }}training-guide/tabata/">{{ home.guideItems["tabata"].title }}</a></dt><dd>{{ home.guideItems["tabata"].description }} {{ arrow() }}</dd></div>
+    <div><dt><a href="{{ homePath }}training-guide/emom/">{{ home.guideItems["emom"].title }}</a></dt><dd>{{ home.guideItems["emom"].description }} {{ arrow() }}</dd></div>
+    <div><dt><a href="{{ homePath }}training-guide/interval-training/">{{ home.guideItems["interval-training"].title }}</a></dt><dd>{{ home.guideItems["interval-training"].description }} {{ arrow() }}</dd></div>
+    <div><dt><a href="{{ homePath }}training-guide/boxing/">{{ home.guideItems["boxing"].title }}</a></dt><dd>{{ home.guideItems["boxing"].description }} {{ arrow() }}</dd></div>
+  </dl>
+</section>
