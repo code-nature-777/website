@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
 const output = resolve(process.argv[2] ?? "_site");
-const origin = "https://code-nature.in";
+const { origin } = JSON.parse(await readFile(new URL("../src/_data/site.json", import.meta.url), "utf8"));
 const languages = { en: "", de: "/de", fr: "/fr", es: "/es", it: "/it", "zh-Hans": "/zh-hans" };
 const articles = ["hiit", "tabata", "emom", "interval-training", "boxing"];
 const routes = ["/", "/training-guide/", "/contact/", "/legal-notice/", "/privacy/",
@@ -16,13 +16,14 @@ function artifact(path) {
 for (const name of ["CNAME", "app-ads.txt", "robots.txt"]) {
   assert.equal(await artifact(`/${name}`), await readFile(name, "utf8"), `${name} differs from its source`);
 }
-assert.equal((await artifact("/CNAME")).trim(), new URL(origin).hostname);
-assert.match(await artifact("/robots.txt"), /^Sitemap: https:\/\/code-nature\.in\/sitemap\.xml\s*$/m);
+const sitemapDirectives = (await artifact("/robots.txt")).split(/\r?\n/).filter((line) => /^Sitemap:/i.test(line));
+assert.deepEqual(sitemapDirectives, [`Sitemap: ${origin}/sitemap.xml`]);
 
 const sitemap = await artifact("/sitemap.xml");
 const sitemapLinks = Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), ([, url]) => url);
 const listed = new Set(sitemapLinks);
 assert.equal(listed.size, sitemapLinks.length, "Duplicate sitemap URLs");
+assert.equal(listed.size, Object.keys(languages).length * routes.length, "Unexpected number of sitemap URLs");
 
 for (const [language, prefix] of Object.entries(languages)) {
   for (const route of routes) {
@@ -32,6 +33,9 @@ for (const [language, prefix] of Object.entries(languages)) {
     assert.ok(listed.has(url), `Missing sitemap URL ${url}`);
     assert.ok(html.includes(`<html lang="${language}">`), `Wrong language on ${path}`);
     assert.ok(html.includes(`<link rel="canonical" href="${url}">`), `Wrong canonical on ${path}`);
+    assert.ok(html.includes(`<meta property="og:url" content="${url}">`), `Wrong Open Graph URL on ${path}`);
+    const socialImage = html.match(/<meta property="og:image" content="([^"]+)">/)?.[1];
+    assert.ok(socialImage?.startsWith(`${origin}/`), `Wrong Open Graph image URL on ${path}`);
     assert.doesNotMatch(html, /<meta\b[^>]*\bname="(?:robots|googlebot|bingbot)"[^>]*\bnoindex\b/i, `Unexpected noindex on ${path}`);
     for (const [alternate, target] of Object.entries({ ...languages, "x-default": "" })) {
       assert.ok(html.includes(`hreflang="${alternate}" href="${origin}${target}${route}"`), `Missing ${alternate} hreflang on ${path}`);
@@ -40,8 +44,11 @@ for (const [language, prefix] of Object.entries(languages)) {
       const schemaType = route === "/" ? "SoftwareApplication" : "Article";
       const schemas = Array.from(html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g),
         ([, json]) => JSON.parse(json));
-      assert.ok(schemas.some((schema) => schema["@type"] === schemaType && schema.inLanguage === language &&
-        (schema.url ?? schema.mainEntityOfPage) === url), `Missing or invalid ${schemaType} on ${path}`);
+      assert.ok(
+        schemas.some((schema) => schema["@type"] === schemaType && schema.inLanguage === language &&
+          (schema.url ?? schema.mainEntityOfPage) === url && schema.image === socialImage),
+        `Missing or invalid ${schemaType} on ${path}`
+      );
     }
   }
 }
