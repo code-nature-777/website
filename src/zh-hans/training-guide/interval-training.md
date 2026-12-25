@@ -6,13 +6,14 @@ title: "间歇训练指南：益处、运动与休息比例、90/90 示例 – i
 description: "了解跑步、步行、骑行、划船和功能性训练怎样安排间歇，并尝试 90 秒慢跑与 90 秒步行交替的练习。"
 heading: "间歇训练"
 intro: "交替安排运动和恢复，既可以积累耐力，也可以练习更快的节奏。"
-socialImage: /assets/relaunch/training-guide/interval-running.jpg
+socialImage: /assets/relaunch/training-guide/interval-athlete.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "一名跑者在清晨沿公园的碎石小路匀速慢跑"
+socialImageAlt: "一名运动员双手撑地做高位平板支撑，将一侧膝盖拉向胸前"
 articleImageSmall:
-  url: /assets/relaunch/training-guide/interval-running-768.jpg
+  url: /assets/relaunch/training-guide/interval-athlete-768.webp
   width: 768
+articleImageCredit: partials/interval-photo-credit.njk
 appCta: true
 ---
 

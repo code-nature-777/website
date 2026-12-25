@@ -2,69 +2,82 @@
 layout: layouts/article.njk
 permalink: /es/training-guide/emom/index.html
 canonicalPath: /es/training-guide/emom/
-title: "EMOM: entrenamiento de 12 minutos para empezar – i.Timer"
-description: "Aprende qué significa EMOM, prueba cuatro ejercicios en 12 minutos y utiliza la misma secuencia con el plan de 20 minutos de i.Timer."
-heading: "EMOM: empieza cada minuto"
-intro: "Si tardas 25 segundos en hacer seis sentadillas, descansa los 35 segundos que quedan. Empieza la siguiente serie al cambiar de minuto."
-socialImage: /assets/relaunch/training-guide/emom-goblet-squat.jpg
+title: "EMOM de 12 minutos inspirado en Arnold Schwarzenegger | i.Timer"
+description: "Descubre por qué Arnold Schwarzenegger recomienda el EMOM y prueba una sesión de 12 minutos con cuatro ejercicios para principiantes, sin equipo de gimnasio."
+heading: "El EMOM de Arnold Schwarzenegger: haz que cada minuto cuente"
+intro: "Cuatro ejercicios, doce minutos y una regla sencilla. Descubre el método de entrenamiento que recomienda Arnold Schwarzenegger y pruébalo."
+socialImage: /assets/relaunch/training-guide/arnold-schwarzenegger-emom.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Una deportista sostiene una pesa rusa delante del pecho durante una sentadilla goblet controlada"
-articleImageSmall:
-  url: /assets/relaunch/training-guide/emom-goblet-squat-768.jpg
-  width: 768
+socialImageAlt: "Arnold Schwarzenegger posa mostrando el bíceps en el escenario del Royal Albert Hall"
+articleImageCredit: partials/emom-photo-credit.njk
 appCta: true
+articleClass: emom-article
+emphasizeIntro: true
 ---
 
-## ¿Cómo funciona EMOM?
+Arnold Schwarzenegger es famoso por sus míticas sesiones de gimnasio. Pero no hace falta entrenar durante horas para que el ejercicio sea eficaz.
 
-**EMOM** significa *Every Minute on the Minute*. Empieza cada ronda al inicio del minuto, completa las repeticiones que te hayas marcado y descansa el tiempo restante. Puedes repetir un movimiento o cambiar de ejercicio cada minuto. [Estudio sobre formatos de entrenamiento funcional][1]
+En su boletín Arnold’s Pump Club presentó un entrenamiento EMOM de cuerpo completo de 20 minutos. Sin rutinas complicadas. Sin material caro. Solo tú y el siguiente minuto.
 
-En [Tabata](/es/training-guide/tabata/) la actividad dura 20 segundos y el descanso 10. En EMOM el minuto comienza a tiempo, pero la duración del esfuerzo y la pausa depende de tus repeticiones.
+## Por qué Arnold apuesta por el EMOM
 
-## Beneficios del entrenamiento EMOM
+Para Arnold, la constancia, el esfuerzo y la progresión importan más que contar con equipos sofisticados. El EMOM lleva esa filosofía a la práctica.
 
-- **Resistencia muscular.** Repite series asequibles que puedas completar con buena técnica. [Revisión de intervalos de cuerpo completo][2]
-- **Trabajo cardiovascular.** Los pasos rápidos o la bicicleta pueden convertir el EMOM en cardio. Los estudios sobre circuitos muestran mejoras aeróbicas, que dependen del ritmo, los ejercicios y los descansos. [Revisión sobre circuitos][3]
-- **Duración previsible.** Doce rondas son doce minutos. Así es más fácil encajar la sesión en tu día.
-- **Carga ajustable.** Si tardas más en terminar, baja el peso o reduce repeticiones. En un estudio con deportistas entrenados, el EMOM produjo menor frecuencia cardiaca y esfuerzo percibido que hacer la misma cantidad de trabajo contrarreloj. [Estudio con el mismo volumen][4]
-- **Progreso medible.** Anota las repeticiones, el peso y el descanso que te queda. Repite la sesión para comparar el ritmo y la comodidad. [Estudio sobre el ritmo en EMOM][5]
-- **Diferentes objetivos.** Utiliza la misma estructura para fuerza, cardio o trabajo de la zona media.
+- Sabes exactamente cuánto durará el entrenamiento.
+- Cada minuto tienes una tarea clara.
+- Puedes adaptar los ejercicios a tu nivel.
+- Puedes seguir tu progreso de una ronda a otra.
 
-## Ejercicios para EMOM
+[Descubre el entrenamiento original de Arnold.][arnold]
 
-- **Peso corporal.** Sentadillas, zancadas hacia atrás o flexiones inclinadas en una pared o superficie firme.
-- **Fuerza.** Sentadillas goblet o remo con mancuerna con un peso controlable.
-- **Cardio.** Pasos laterales rápidos, remo o bicicleta. En la bici puedes pedalear rápido unos segundos y bajar el ritmo el resto del minuto.
-- **Zona media.** Bird dogs, dead bugs o una plancha breve, con repeticiones controladas. [Guía de Mayo Clinic][6]
+## Así funciona el EMOM, minuto a minuto
 
-## EMOM de 12 minutos para principiantes
+EMOM son las siglas de **Every Minute on the Minute**. Empiezas cada ejercicio al comienzo de un minuto.
 
-Calienta con unos minutos de movimiento suave. Haz **un ejercicio por minuto** y descansa el resto.
+Si haces seis sentadillas en 25 segundos, te quedan 35 segundos para recuperarte. En cuanto empiece el siguiente minuto, toca pasar al siguiente ejercicio.
 
-1. **Sentadillas.** Seis repeticiones con tu peso corporal, hasta una profundidad cómoda.
-2. **Flexiones inclinadas.** Seis repeticiones con las manos en la pared o en una superficie estable.
-3. **Puentes de glúteos.** Ocho repeticiones, subiendo y bajando la cadera con control.
-4. **Bird dogs.** Tres repeticiones por lado con el tronco estable. Empieza moviendo solo un brazo o una pierna si te resulta más fácil.
+Con el paso de las rondas, puede costarte más hacer las mismas repeticiones. El tiempo de descanso que te queda te sirve para saber si mantienes el ritmo.
 
-Completa **tres vueltas para 12 minutos** o **cinco para 20 minutos**. Intenta acabar cada serie en 20 a 30 segundos y reduce las repeticiones si necesitas más descanso. [Calentamiento][7] y [técnica para la zona media][6]
+El EMOM no es una carrera. Un [estudio con doce participantes entrenados][emom-study] observó que las pausas programadas del EMOM reducían la exigencia fisiológica en comparación con hacer el mismo trabajo en el menor tiempo posible.
 
-## Adapta el EMOM a tu nivel
+## Tu sesión EMOM de 12 minutos inspirada en Arnold
 
-- **Principiante.** Reduce las repeticiones o vueltas y elige una variante más fácil.
-- **Intermedio.** Si controlas las tres vueltas, aumenta algunas repeticiones o elige una variante algo más difícil y conserva tiempo de descanso.
-- **Avanzado.** Ajusta el peso, las repeticiones o las vueltas según tu objetivo. Cambia una variable cada vez para observar su efecto. [Estudio sobre el ritmo][5]
+¿Te animas a probarla? Esta variante es apta para principiantes y no requiere equipo de gimnasio.
 
-Si prefieres que cada ronda tenga el mismo esfuerzo y descanso, prueba [intervalos de duración fija](/es/training-guide/interval-training/).
+**Duración:** 12 minutos\
+**Ejercicios:** 4\
+**Rondas:** 3
 
-## Entrena EMOM con i.Timer
+| Minuto | Ejercicio | Repeticiones |
+|---|---|---:|
+| 1 | Sentadillas con el peso corporal | 6 |
+| 2 | Flexiones inclinadas con las manos elevadas | 6 |
+| 3 | Puentes de glúteos | 8 |
+| 4 | Extensiones de brazo y pierna contrarios a cuatro apoyos (bird dog) | 3 por lado |
 
-El plan **EMOM** tiene **20 rondas de 60 segundos de actividad** y **0 segundos de descanso adicional**. Termina las repeticiones, descansa dentro de ese minuto y cambia de ejercicio al empezar la siguiente ronda. Para el ejemplo, detente en la ronda 12 o completa las 20 para hacer cinco vueltas.
+Calienta antes de empezar. Haz cada ejercicio al inicio del minuto y descansa hasta que empiece el siguiente. Completa la secuencia tres veces en total.
 
-[1]: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2024.1358191/full
-[2]: https://www.mdpi.com/1660-4601/19/15/9559
-[3]: https://www.mdpi.com/2079-7737/10/5/377
-[4]: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2024.1511961/full
-[5]: https://www.mdpi.com/2075-4663/9/11/144
-[6]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/core-strength/art-20546851?s=6
-[7]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517
+## ¿Quieres subir el nivel?
+
+A medida que estés en mejor forma, adapta el entrenamiento a tu gusto:
+
+- **Añade repeticiones** sin perder la técnica.
+- **Añade resistencia** con mancuernas o bandas elásticas.
+- **Elige variantes más difíciles**, como las flexiones en el suelo.
+- **Alarga el entrenamiento** a cinco rondas para completar una sesión de 20 minutos.
+
+Cambia solo una cosa cada vez y deja tiempo suficiente para recuperarte.
+
+La idea no es sobrevivir al entrenamiento. Es crear una rutina a la que puedas volver con ganas.
+
+## Empieza a entrenar con i.Timer
+
+Deja que i.Timer controle el tiempo mientras tú te concentras en los movimientos. Elige la plantilla EMOM o crea tu propia sesión de doce minutos.
+
+Activo: 1 min, Desc: 0 min, Series: 12
+
+**Ready. Set. Train.**
+
+[arnold]: https://arnoldspumpclub.com/blogs/newsletter/the-paycheck-problem
+[emom-study]: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2024.1511961/full

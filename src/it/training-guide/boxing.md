@@ -2,60 +2,62 @@
 layout: layouts/article.njk
 permalink: /it/training-guide/boxing/index.html
 canonicalPath: /it/training-guide/boxing/
-title: "Allenamento di boxe: esercizi, round e timer – i.Timer"
-description: "Scopri boxe a vuoto, gioco di gambe, sacco e colpitori. Prova tre round con il timer di i.Timer."
-heading: "Allenamento di boxe"
-intro: "Trova il tuo ritmo alternando gioco di gambe, boxe a vuoto e sacco. Dai a ogni round un obiettivo e usa la pausa per recuperare."
-socialImage: /assets/relaunch/training-guide/boxing-rounds.jpg
-socialImageWidth: 1440
-socialImageHeight: 810
-socialImageAlt: "Un uomo con guantoni neri si allena al sacco in una palestra di boxe"
-articleImageSmall:
-  url: /assets/relaunch/training-guide/boxing-rounds-768.jpg
-  width: 768
+title: "Allenati come Mike Tyson: 12 minuti di boxe | i.Timer"
+description: "Prova un allenamento di boxe di 12 minuti ispirato a Mike Tyson, con quattro round di boxe a vuoto, gioco di gambe ed esercizi a corpo libero. Non servono attrezzi."
+heading: "Allenati come Mike Tyson: 12 minuti di boxe"
+intro: "Velocità esplosiva, combinazioni potenti e movimento continuo. A soli 20 anni, Mike Tyson è diventato il più giovane campione del mondo dei pesi massimi nella storia della boxe. Dietro la sua straordinaria potenza c’era una filosofia di allenamento basata su ripetizione, preparazione fisica e disciplina."
+socialImage: /assets/relaunch/training-guide/mike-tyson-tyrell-biggs-1987.webp
+socialImageWidth: 600
+socialImageHeight: 338
+socialImageAlt: "Mike Tyson si appoggia alle corde mentre Tyrell Biggs è al tappeto durante l’incontro per il titolo del 1987"
+articleImageCredit: partials/boxing-photo-credit.njk
 appCta: true
+articleClass: boxing-article
 ---
 
-## Che cos’è l’allenamento di boxe?
+Puoi portare un po’ di quell’intensità nel tuo allenamento anche senza salire sul ring.
 
-La boxe classica sviluppa tecnica, ritmo, gioco di gambe e condizione fisica. Una sessione può includere boxe a vuoto, esercizi al sacco e lavoro ai colpitori. La preparazione agonistica può includere sparring supervisionato. La boxe fitness usa molti degli stessi esercizi senza contatto tra partecipanti, in autonomia, in gruppo o con un allenatore. [Cleveland Clinic][1]
+## Cosa rendeva così efficace l’allenamento di Mike Tyson?
 
-## Benefici della boxe
+Sotto la guida del leggendario allenatore Cus D’Amato, Tyson ha sviluppato uno stile inconfondibile che univa velocità, movimenti esplosivi e continui movimenti della testa.
 
-- **Forma cardiovascolare.** Muoversi durante un round alza la frequenza cardiaca e può migliorare la resistenza aerobica nel tempo. [Harvard Health][2]
-- **Resistenza muscolare.** Passi e colpi ripetuti impegnano gambe, spalle e tronco per tutta la ripresa. [Cleveland Clinic][1]
-- **Tutto il corpo.** Le gambe ti spostano, il tronco ruota e le braccia tengono il ritmo. [Cleveland Clinic][1]
-- **Coordinazione.** Abbina gesti e passi o reagisci ai segnali dell’allenatore per esercitare tempismo e coordinazione tra mano e occhio. [Harvard Health][2]
-- **Agilità ed equilibrio.** Spostati in diverse direzioni e gira con fluidità per mantenere la stabilità. [Harvard Health sul gioco di gambe][3]
-- **Staccare la mente.** Concentrati sul ritmo del round per prenderti una pausa dalla giornata. I primi studi suggeriscono possibili benefici della boxe senza contatto su stress e umore. [Revisione esplorativa][4]
+Nel suo allenamento spiccavano tre elementi:
 
-## Diversi modi di allenarti
+- **Velocità e coordinazione:** Concatenare i colpi con rapidità e controllo.
+- **Gioco di gambe e spostamenti:** Mantenere l’equilibrio cambiando posizione di continuo.
+- **Preparazione fisica:** Sviluppare la resistenza necessaria per mantenere una buona tecnica fino alla fine di ogni round.
 
-- **Boxe a vuoto.** Muoviti e tira colpi a vuoto per allenare ritmo e coordinazione.
-- **Sacco.** Alterna brevi fasi al sacco con movimento leggero, a un ritmo gestibile.
-- **Gioco di gambe.** Alterna passi in avanti, indietro e laterali per lavorare su equilibrio e cambi di direzione.
-- **Colpitori.** Segui le indicazioni di un allenatore o di un compagno che tiene i colpitori per allenare reazione e ritmo. [Cleveland Clinic][1]
+In un’intervista a Boxing News, Tyson ha sottolineato l’importanza della velocità, del movimento e del lavoro al sacco.
 
-## Un allenamento di tre round
+## Come funziona l’allenamento di boxe?
 
-Fai **cinque minuti** di riscaldamento con passi tranquilli e movimenti morbidi delle braccia. Alla fine dedica **cinque minuti** al defaticamento. [Mayo Clinic][5]
+Nella boxe professionistica, un round dura normalmente tre minuti ed è seguito da un minuto di recupero. Questa alternanza fa della boxe una forma di allenamento a intervalli.
 
-Fai **tre minuti per round** e **un minuto di recupero tra i round**. Cammina piano o resta fermo finché il respiro si calma.
+Anche senza un avversario, la boxe senza contatto può aiutarti a migliorare resistenza, coordinazione ed equilibrio.
 
-1. **Passi ed equilibrio.** Vai avanti e indietro, passa ai passi laterali e mescola le direzioni nell’ultimo minuto.
-2. **Boxe a vuoto e ritmo.** Alterna 30 secondi di movimenti morbidi e colpi a vuoto con 30 secondi di gioco di gambe leggero.
-3. **Sacco e ritmo.** Se hai familiarità con il sacco, alterna 20 secondi di lavoro leggero e 40 secondi di movimento facile. Puoi fare lo stesso schema a vuoto.
+## Il tuo allenamento di boxe di 12 minuti ispirato a Tyson
 
-### Adatta la sessione al tuo livello
+Non servono attrezzi, sparring o un ring. Riscaldati per qualche minuto, poi completa quattro round da due minuti, con un minuto di recupero dopo ciascuno.
 
-Parti con **round da uno o due minuti** e mantieni il minuto di pausa. Passa a tre minuti quando tutti i round sono regolari. Se ti alleni già, allunga le fasi di lavoro nell’ultimo round, per esempio 30 secondi al sacco e 30 di movimento leggero.
+| Round | Esercizio |
+|---|---|
+| 1 | Boxe a vuoto con colpi controllati e spostamenti leggeri |
+| 2 | Gioco di gambe con passi avanti, indietro e di lato |
+| 3 | Squat a corpo libero e boxe a vuoto a bassa intensità |
+| 4 | Boxe a vuoto combinando colpi e spostamenti |
 
-## Boxe con i.Timer
+Concentrati sulla tecnica e dosa la potenza dei colpi. Tieni le ginocchia morbide ed evita di bloccare i gomiti a fine estensione quando colpisci.
 
-Il modello **Boxe** imposta **3 round da 3 minuti con 1 minuto di recupero**. Il timer segnala ogni cambio. Se segue una pausa anche dopo l’ultimo round, usala per iniziare il defaticamento.
+## Vuoi alzare il livello?
 
-[1]: https://health.clevelandclinic.org/benefits-of-boxing
-[2]: https://www.harvardhealth.org/exercise-and-fitness/punch-up-your-exercise-routine-with-fitness-boxing
-[3]: https://www.harvardhealth.org/healthy-aging-and-longevity/punch-up-your-fitness
-[4]: https://pubmed.ncbi.nlm.nih.gov/37426738/
-[5]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517
+- **Principiante:** Riduci i round a un minuto.
+- **Intermedio:** Completa l’allenamento di 12 minuti.
+- **Avanzato:** Allunga ogni round a tre minuti o aggiungi altri round.
+
+Migliora la tecnica prima di aumentare l’intensità.
+
+## Inizia ad allenarti con i.Timer
+
+Imposta i round e scegli quanto recuperare. Lascia che i.Timer tenga il tempo mentre tu ti concentri sui movimenti.
+
+**Ready. Set. Train.**

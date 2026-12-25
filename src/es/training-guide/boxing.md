@@ -2,60 +2,62 @@
 layout: layouts/article.njk
 permalink: /es/training-guide/boxing/index.html
 canonicalPath: /es/training-guide/boxing/
-title: "Entrenamiento de boxeo: ejercicios, asaltos y temporizador – i.Timer"
-description: "Descubre la sombra, el juego de pies, el saco y las manoplas. Prueba tres asaltos con el temporizador de boxeo de i.Timer."
-heading: "Entrenamiento de boxeo"
-intro: "Encuentra tu ritmo con desplazamientos, sombra y saco. Entra en cada asalto con un objetivo y aprovecha las pausas."
-socialImage: /assets/relaunch/training-guide/boxing-rounds.jpg
-socialImageWidth: 1440
-socialImageHeight: 810
-socialImageAlt: "Un hombre con guantes negros entrena en un saco de un gimnasio de boxeo"
-articleImageSmall:
-  url: /assets/relaunch/training-guide/boxing-rounds-768.jpg
-  width: 768
+title: "Entrena como Mike Tyson: 12 minutos de boxeo | i.Timer"
+description: "Prueba una sesión de boxeo de 12 minutos inspirada en Mike Tyson, con cuatro asaltos de boxeo de sombra, juego de pies y ejercicios con tu propio peso. Sin material."
+heading: "Entrena como Mike Tyson: 12 minutos de boxeo"
+intro: "Velocidad explosiva, combinaciones potentes y movimiento constante. Con solo 20 años, Mike Tyson se convirtió en el campeón mundial de los pesos pesados más joven de la historia del boxeo. Detrás de su impresionante pegada había una filosofía de entrenamiento basada en la repetición, la preparación física y la disciplina."
+socialImage: /assets/relaunch/training-guide/mike-tyson-tyrell-biggs-1987.webp
+socialImageWidth: 600
+socialImageHeight: 338
+socialImageAlt: "Mike Tyson se apoya en las cuerdas mientras Tyrell Biggs yace en la lona durante su combate por el título en 1987"
+articleImageCredit: partials/boxing-photo-credit.njk
 appCta: true
+articleClass: boxing-article
 ---
 
-## ¿Qué es el entrenamiento de boxeo?
+Puedes llevar parte de esa intensidad a tu entrenamiento sin subir a un cuadrilátero.
 
-El boxeo clásico trabaja técnica, coordinación, juego de pies y condición física. Suele incluir sombra, saco y manoplas con un entrenador. La preparación competitiva también puede incluir sparring supervisado. El boxeo de acondicionamiento utiliza muchos de esos ejercicios sin contacto entre participantes. Puedes practicar solo, en una clase o con un entrenador. [Cleveland Clinic][1]
+## ¿Qué hacía tan efectivo el entrenamiento de Mike Tyson?
 
-## Beneficios de entrenar boxeo
+Con el legendario entrenador Cus D’Amato, Tyson desarrolló un estilo propio que combinaba velocidad, movimientos explosivos y un movimiento constante de la cabeza.
 
-- **Condición cardiovascular.** Moverte durante todo un asalto eleva la frecuencia cardiaca y puede mejorar la resistencia aeróbica. [Harvard Health][2]
-- **Resistencia muscular.** Los pasos y los golpes repetidos exigen a las piernas, los hombros y el tronco. [Cleveland Clinic][1]
-- **Cuerpo completo.** Las piernas te desplazan, el tronco gira y los brazos mantienen el ritmo. [Cleveland Clinic][1]
-- **Coordinación.** Combinar manos y pies o responder a las señales del entrenador ejercita la coordinación entre la vista y las manos. [Harvard Health][2]
-- **Agilidad y equilibrio.** Cambia de dirección y gira con fluidez para practicar la estabilidad en movimiento. [Harvard Health sobre juego de pies][3]
-- **Desconexión mental.** Concentrarte en el ritmo te ayuda a hacer una pausa. Los primeros estudios sugieren que el boxeo sin contacto puede ayudar con el estrés y el estado de ánimo. [Revisión exploratoria][4]
+En su entrenamiento destacaban tres elementos:
 
-## Diferentes formas de entrenar
+- **Velocidad y coordinación:** Encadenar golpes rápidos y controlados.
+- **Juego de pies y desplazamientos:** Cambiar constantemente de posición sin perder el equilibrio.
+- **Preparación física:** Desarrollar la resistencia necesaria para mantener la técnica durante todo el asalto.
 
-- **Sombra.** Muévete y golpea al aire para trabajar el ritmo y la coordinación.
-- **Saco.** Alterna tramos cortos de trabajo con movimientos suaves para mantener el ritmo.
-- **Juego de pies.** Combina pasos adelante, atrás y laterales para trabajar el equilibrio y los cambios de dirección.
-- **Manoplas.** Sigue las señales de un entrenador o compañero que sujeta las manoplas. Practica la reacción y un ritmo estable. [Cleveland Clinic][1]
+En una entrevista con Boxing News, Tyson destacó la importancia de la velocidad, el movimiento y el trabajo con el saco.
 
-## Una sesión de tres asaltos
+## ¿Cómo funciona el entrenamiento de boxeo?
 
-**Calienta cinco minutos** con pasos cómodos y movimientos suaves de brazos. Termina con **otros cinco minutos** de actividad suave. [Mayo Clinic][5]
+En el boxeo profesional, un asalto suele durar tres minutos y va seguido de un minuto de recuperación. Esta alternancia hace del boxeo una forma de entrenamiento por intervalos.
 
-Trabaja **tres minutos por asalto** y descansa **un minuto entre asaltos**. Camina despacio o espera en el sitio a recuperar el aliento.
+Incluso sin rival, el boxeo sin contacto puede ayudarte a mejorar la resistencia, la coordinación y el equilibrio.
 
-1. **Juego de pies y equilibrio.** Empieza adelante y atrás, pasa a pasos laterales y combina direcciones al final.
-2. **Sombra y ritmo.** Alterna 30 segundos de sombra suave con 30 segundos de desplazamientos ligeros.
-3. **Saco y ritmo.** Si conoces el saco, alterna 20 segundos de trabajo ligero y 40 de movimiento suave. Puedes repetir el mismo patrón haciendo sombra.
+## Tu sesión de boxeo de 12 minutos inspirada en Tyson
 
-### Ajusta el entrenamiento a tu nivel
+No necesitas material, hacer sparring ni subir a un cuadrilátero. Calienta unos minutos y luego completa cuatro asaltos de dos minutos, con un minuto de recuperación después de cada uno.
 
-Empieza con **asaltos de uno o dos minutos** y conserva el minuto completo de descanso. Pasa a tres minutos cuando mantengas un ritmo regular. Si ya entrenas con frecuencia, alarga el trabajo del último asalto, por ejemplo a 30 segundos de saco y 30 segundos de movimiento suave.
+| Asalto | Ejercicio |
+|---|---|
+| 1 | Boxeo de sombra con golpes controlados y desplazamientos suaves |
+| 2 | Juego de pies con pasos hacia delante, hacia atrás y hacia los lados |
+| 3 | Sentadillas con tu propio peso y boxeo de sombra suave |
+| 4 | Boxeo de sombra combinando golpes y desplazamientos |
 
-## Boxeo con i.Timer
+Prioriza la técnica y controla la potencia de los golpes. Mantén las rodillas relajadas y evita extender los codos del todo al golpear.
 
-El plan **Boxeo** tiene **3 asaltos de 3 minutos con 1 minuto de descanso**. El temporizador avisa de cada cambio. Si incluye un descanso tras el último asalto, úsalo para empezar la vuelta a la calma.
+## ¿Quieres subir el nivel?
 
-[1]: https://health.clevelandclinic.org/benefits-of-boxing
-[2]: https://www.harvardhealth.org/exercise-and-fitness/punch-up-your-exercise-routine-with-fitness-boxing
-[3]: https://www.harvardhealth.org/healthy-aging-and-longevity/punch-up-your-fitness
-[4]: https://pubmed.ncbi.nlm.nih.gov/37426738/
-[5]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517
+- **Principiante:** Reduce los asaltos a un minuto.
+- **Intermedio:** Completa la sesión de 12 minutos.
+- **Avanzado:** Alarga cada asalto a tres minutos o añade más asaltos.
+
+Mejora tu técnica antes de aumentar la intensidad.
+
+## Empieza a entrenar con i.Timer
+
+Configura los asaltos y elige cuánto quieres descansar. Deja que i.Timer lleve el tiempo mientras tú te concentras en los movimientos.
+
+**Ready. Set. Train.**
