@@ -23,7 +23,7 @@ ogType: article
 
 <article class="training-article{% if articleClass %} {{ articleClass }}{% endif %}" aria-labelledby="article-title">
   <header class="shell article-header">
-    <a class="article-back" href="{{ ui.guideUrl or (homePath + 'training-guide/') }}"><span aria-hidden="true">←</span> {{ ui.guide }}</a>
+    <a class="article-back" href="{{ homePath }}#training-guide"><span aria-hidden="true">←</span> {{ ui.guide }}</a>
     <h1 id="article-title">{{ heading }}</h1>
     <p class="article-intro">{% if emphasizeIntro %}<strong>{{ intro }}</strong>{% else %}{{ intro }}{% endif %}</p>
   </header>
