@@ -6,13 +6,14 @@ title: "Intervalltraining: Vorteile, Pausen und 90/90-Workout | i.Timer"
 description: "Plane Belastung und Erholung beim Gehen, Laufen, Radfahren, Rudern oder funktionellen Training. Probiere ein 90/90-Lauftraining aus."
 heading: "Intervalltraining"
 intro: "Wechsle Belastung und Erholung so ab, dass die Einheit zu deinem Ziel passt. So kannst du Ausdauer aufbauen oder ein schnelleres Tempo üben."
-socialImage: /assets/relaunch/training-guide/interval-running.jpg
+socialImage: /assets/relaunch/training-guide/interval-athlete.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Eine Person joggt in gleichmäßigem Tempo auf einem Schotterweg im Park im weichen Morgenlicht"
+socialImageAlt: "Eine Sportlerin zieht im hohen Stütz ein Knie zur Brust"
 articleImageSmall:
-  url: /assets/relaunch/training-guide/interval-running-768.jpg
+  url: /assets/relaunch/training-guide/interval-athlete-768.webp
   width: 768
+articleImageCredit: partials/interval-photo-credit.njk
 appCta: true
 ---
 

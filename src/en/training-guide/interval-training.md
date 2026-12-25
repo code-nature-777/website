@@ -6,13 +6,14 @@ title: "Interval Training Guide: Benefits, Ratios & Workout | i.Timer"
 description: "Choose a work-to-rest ratio for walking, running, cycling, rowing or functional training. Try a 90/90 run-walk workout and progress at your own pace."
 heading: "Interval training"
 intro: "Alternate work and recovery to make a session fit your goal, whether that’s building endurance or practicing a faster pace."
-socialImage: /assets/relaunch/training-guide/interval-running.jpg
+socialImage: /assets/relaunch/training-guide/interval-athlete.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Runner jogging at a steady pace along a gravel park path in soft morning light"
+socialImageAlt: "Athlete in a high plank drawing one knee toward her chest in a gym"
 articleImageSmall:
-  url: /assets/relaunch/training-guide/interval-running-768.jpg
+  url: /assets/relaunch/training-guide/interval-athlete-768.webp
   width: 768
+articleImageCredit: partials/interval-photo-credit.njk
 appCta: true
 ---
 

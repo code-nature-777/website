@@ -21,20 +21,22 @@ ogType: article
 }
 </script>
 
-<article class="training-article" aria-labelledby="article-title">
+<article class="training-article{% if articleClass %} {{ articleClass }}{% endif %}" aria-labelledby="article-title">
   <header class="shell article-header">
     <a class="article-back" href="{{ ui.guideUrl or (homePath + 'training-guide/') }}"><span aria-hidden="true">←</span> {{ ui.guide }}</a>
     <h1 id="article-title">{{ heading }}</h1>
-    <p class="article-intro">{{ intro }}</p>
+    <p class="article-intro">{% if emphasizeIntro %}<strong>{{ intro }}</strong>{% else %}{{ intro }}{% endif %}</p>
   </header>
 
-  <div class="shell article-image">
+  {% set imageContainer = "figure" if articleImageCredit else "div" %}
+  <{{ imageContainer }} class="shell article-image">
     <img src="{{ socialImage }}"
       {% if articleImageSmall %}srcset="{{ articleImageSmall.url }} {{ articleImageSmall.width }}w, {{ socialImage }} {{ socialImageWidth }}w"
       sizes="(max-width: 970px) 90vw, (max-width: 1410px) 88vw, 1240px"{% endif %}
       width="{{ socialImageWidth }}" height="{{ socialImageHeight }}"
       fetchpriority="high" decoding="async" alt="{{ socialImageAlt }}">
-  </div>
+    {% if articleImageCredit %}{% include articleImageCredit %}{% endif %}
+  </{{ imageContainer }}>
 
   <div class="shell article-flow">
     <div class="article-body">

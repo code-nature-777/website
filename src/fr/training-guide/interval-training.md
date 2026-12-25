@@ -6,13 +6,14 @@ title: "Entraînement fractionné : effort, récupération et séance 90/90 – 
 description: "Dose tes intervalles pour marcher, courir, pédaler ou ramer et essaie une séance alternant 90 secondes de course et de marche."
 heading: "Entraînement fractionné"
 intro: "Alterner effort et récupération permet de travailler ton endurance ou de t’habituer à une allure plus rapide."
-socialImage: /assets/relaunch/training-guide/interval-running.jpg
+socialImage: /assets/relaunch/training-guide/interval-athlete.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Une personne court à allure régulière sur une allée de gravier dans la lumière du matin"
+socialImageAlt: "Une sportive en planche haute ramène un genou vers la poitrine"
 articleImageSmall:
-  url: /assets/relaunch/training-guide/interval-running-768.jpg
+  url: /assets/relaunch/training-guide/interval-athlete-768.webp
   width: 768
+articleImageCredit: partials/interval-photo-credit.njk
 appCta: true
 ---
 

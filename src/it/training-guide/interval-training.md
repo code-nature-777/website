@@ -6,13 +6,14 @@ title: "Allenamento a intervalli: benefici, recupero e sessione 90/90 – i.Time
 description: "Scegli i tempi di attività e recupero per camminata, corsa, bici o vogatore e prova un allenamento corsa-camminata 90/90."
 heading: "Allenamento a intervalli"
 intro: "Alterna lavoro e recupero per costruire resistenza o abituarti a un ritmo più veloce."
-socialImage: /assets/relaunch/training-guide/interval-running.jpg
+socialImage: /assets/relaunch/training-guide/interval-athlete.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Una persona corre a ritmo regolare su un sentiero di ghiaia in un parco alla luce del mattino"
+socialImageAlt: "Un’atleta porta un ginocchio verso il petto in posizione di plank alto"
 articleImageSmall:
-  url: /assets/relaunch/training-guide/interval-running-768.jpg
+  url: /assets/relaunch/training-guide/interval-athlete-768.webp
   width: 768
+articleImageCredit: partials/interval-photo-credit.njk
 appCta: true
 ---
 
