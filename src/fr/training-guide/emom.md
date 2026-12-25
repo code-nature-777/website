@@ -2,69 +2,82 @@
 layout: layouts/article.njk
 permalink: /fr/training-guide/emom/index.html
 canonicalPath: /fr/training-guide/emom/
-title: "EMOM : une séance de 12 minutes pour débuter – i.Timer"
-description: "Apprends à doser tes efforts en EMOM, essaie quatre exercices sur douze minutes et retrouve le modèle de 20 minutes dans i.Timer."
-heading: "EMOM : à chaque minute"
-intro: "Si six squats te prennent 25 secondes, récupère pendant les 35 secondes restantes. Le prochain exercice commence à la minute suivante."
-socialImage: /assets/relaunch/training-guide/emom-goblet-squat.jpg
+title: "EMOM de 12 minutes inspiré d’Arnold Schwarzenegger | i.Timer"
+description: "Découvre pourquoi Arnold Schwarzenegger recommande l’EMOM et essaie une séance de 12 minutes avec quatre exercices accessibles, sans matériel de musculation."
+heading: "L’EMOM d’Arnold Schwarzenegger : chaque minute compte"
+intro: "Quatre exercices, douze minutes et une règle toute simple. Découvre la méthode d’entraînement recommandée par Arnold Schwarzenegger et essaie-la à ton tour."
+socialImage: /assets/relaunch/training-guide/arnold-schwarzenegger-emom.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Une sportive tient une kettlebell contre sa poitrine pendant un goblet squat contrôlé"
-articleImageSmall:
-  url: /assets/relaunch/training-guide/emom-goblet-squat-768.jpg
-  width: 768
+socialImageAlt: "Arnold Schwarzenegger contracte son biceps sur la scène du Royal Albert Hall"
+articleImageCredit: partials/emom-photo-credit.njk
 appCta: true
+articleClass: emom-article
+emphasizeIntro: true
 ---
 
-## Comment fonctionne l’EMOM ?
+Arnold Schwarzenegger est connu pour ses séances mythiques en salle de sport. Pourtant, il n’est pas nécessaire de s’entraîner des heures pour que ce soit efficace.
 
-**EMOM** signifie *Every Minute on the Minute*. Fais le nombre de répétitions prévu au début de la minute et récupère sur le temps restant. Répète le même mouvement ou change d’exercice à chaque minute. [Comparaison des formats fonctionnels][1]
+Dans sa newsletter Arnold’s Pump Club, il a présenté une séance d’EMOM de 20 minutes qui fait travailler tout le corps. Pas de programme compliqué. Pas de matériel coûteux. Juste toi et la prochaine minute.
 
-En [Tabata](/fr/training-guide/tabata/), l’effort dure 20 secondes et la pause 10. En EMOM, les minutes commencent toujours à l’heure, mais le temps d’effort varie selon la vitesse des répétitions.
+## Pourquoi Arnold mise sur l’EMOM
 
-## Quels sont les avantages ?
+Pour Arnold, la régularité, l’effort et la progression comptent plus que le matériel sophistiqué. L’EMOM permet de mettre cette idée en pratique.
 
-- **Endurance musculaire.** Répète des séries que tu peux terminer en gardant une bonne technique. [Revue du fractionné complet][2]
-- **Cardio.** Des mouvements dynamiques comme la marche rapide ou le vélo peuvent rendre la séance plus intense. Les études sur les circuits montrent des gains aérobies, selon le rythme, les exercices et la récupération. [Revue des circuits][3]
-- **Durée prévisible.** Douze tours prennent douze minutes, ce qui facilite la planification.
-- **Charge modulable.** Réduis le poids ou les répétitions si tu manques de récupération. Chez des sportifs entraînés, une étude a mesuré un effort perçu et une fréquence cardiaque plus faibles en EMOM qu’en réalisant le même travail le plus vite possible. [Étude à volume identique][4]
-- **Progrès mesurables.** Note les répétitions, la charge et la récupération restante. Refaire la même séance permet de comparer ton rythme et ton aisance. [Étude sur la gestion du rythme][5]
-- **Plusieurs usages.** Garde le rythme minute par minute et choisis des mouvements de force, de cardio ou de gainage.
+- Tu sais exactement combien de temps durera ta séance.
+- À chaque minute, tu as un objectif précis.
+- Tu peux adapter les exercices à ton niveau.
+- Tu peux suivre tes progrès d’un tour à l’autre.
 
-## Quels exercices choisir ?
+[Découvre la séance originale d’Arnold.][arnold]
 
-- **Poids du corps.** Squats, fentes arrière ou pompes inclinées contre un mur ou un banc stable.
-- **Force.** Goblet squats ou tirages avec haltère, avec une charge maîtrisée.
-- **Cardio.** Pas latéraux dynamiques, rameur ou vélo. Sur le vélo, accélère brièvement avant de terminer la minute doucement.
-- **Gainage.** Bird dogs, dead bugs ou planche courte. Prends ton temps sur chaque répétition. [Guide de la Mayo Clinic][6]
+## Une minute, un exercice : comment ça marche ?
 
-## EMOM débutant en 12 minutes
+EMOM signifie **Every Minute on the Minute**. Chaque exercice commence au début d’une nouvelle minute.
 
-Échauffe-toi quelques minutes puis fais **un exercice par minute**. Repose-toi jusqu’à la minute suivante.
+Si tu fais six squats en 25 secondes, il te reste 35 secondes pour récupérer. Dès que la minute suivante commence, passe à l’exercice suivant.
 
-1. **Squats.** Six répétitions au poids du corps, à une profondeur confortable.
-2. **Pompes inclinées.** Six répétitions contre un mur ou sur un support stable.
-3. **Pont fessier.** Huit répétitions, en contrôlant la montée et la descente du bassin.
-4. **Bird dogs.** Trois répétitions par côté, en gardant le buste stable. Au besoin, ne bouge qu’un membre à la fois.
+Au fil des tours, le même nombre de répétitions peut devenir plus difficile à tenir. Le temps de récupération qu’il te reste t’aide à suivre ton rythme.
 
-Fais **trois passages pour 12 minutes** ou **cinq pour 20 minutes**. Vise environ 20 à 30 secondes par série et réduis les répétitions si tu as besoin de repos. [Échauffement][7] et [technique de gainage][6]
+L’EMOM n’est pas une course. Une [étude menée auprès de douze personnes entraînées][emom-study] a montré que les pauses prévues en EMOM réduisaient la sollicitation physiologique par rapport au même volume d’exercice réalisé le plus vite possible.
 
-## Adapter l’EMOM à ton niveau
+## Ta séance EMOM de 12 minutes inspirée d’Arnold
 
-- **Débutant.** Simplifie l’exercice, réduis les répétitions ou le nombre de passages.
-- **Intermédiaire.** Si les trois passages sont réguliers, ajoute quelques répétitions ou une variante un peu plus difficile en gardant du repos.
-- **Expérimenté.** Ajuste la charge, les répétitions ou les passages, un paramètre à la fois, pour observer l’effet sur l’effort et la récupération. [Recherche sur le rythme en EMOM][5]
+Envie d’essayer ? Cette version est accessible aux débutants et ne nécessite aucun matériel de musculation.
 
-Pour des durées fixes à chaque tour, essaie [l’entraînement fractionné](/fr/training-guide/interval-training/).
+**Durée :** 12 minutes\
+**Exercices :** 4\
+**Tours :** 3
 
-## L’EMOM avec i.Timer
+| Minute | Exercice | Répétitions |
+|---|---|---:|
+| 1 | Squats au poids du corps | 6 |
+| 2 | Pompes inclinées, mains surélevées | 6 |
+| 3 | Pont fessier | 8 |
+| 4 | Extension bras-jambe opposés à quatre pattes (bird dog) | 3 par côté |
 
-Le modèle **EMOM** lance **20 tours de 60 secondes**, avec **0 seconde** de pause supplémentaire. Récupère dans la minute en cours, puis lance l’exercice suivant au nouveau tour. Arrête-toi à 12 ou va jusqu’à 20 pour cinq passages.
+Échauffe-toi avant de commencer. Fais chaque exercice en début de minute, puis repose-toi jusqu’à la suivante. Répète l’enchaînement trois fois au total.
 
-[1]: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2024.1358191/full
-[2]: https://www.mdpi.com/1660-4601/19/15/9559
-[3]: https://www.mdpi.com/2079-7737/10/5/377
-[4]: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2024.1511961/full
-[5]: https://www.mdpi.com/2075-4663/9/11/144
-[6]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/core-strength/art-20546851?s=6
-[7]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517
+## Envie de corser la séance ?
+
+À mesure que ta condition physique s’améliore, adapte la séance :
+
+- **Ajoute des répétitions** en gardant une bonne technique.
+- **Ajoute de la résistance** avec des haltères ou des élastiques.
+- **Choisis des variantes plus difficiles**, comme les pompes classiques.
+- **Passe à cinq tours** pour une séance de 20 minutes.
+
+Ne change qu’un élément à la fois et garde assez de temps pour récupérer.
+
+Le but n’est pas de tenir coûte que coûte. C’est de trouver une routine que tu auras envie de reprendre régulièrement.
+
+## Lance ta séance avec i.Timer
+
+Laisse i.Timer gérer le chrono pendant que tu te concentres sur tes mouvements. Choisis le modèle EMOM ou crée ta propre séance de douze minutes.
+
+Actif : 1 min, Repos : 0 min, Séries : 12
+
+**Ready. Set. Train.**
+
+[arnold]: https://arnoldspumpclub.com/blogs/newsletter/the-paycheck-problem
+[emom-study]: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2024.1511961/full

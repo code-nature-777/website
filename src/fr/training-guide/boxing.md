@@ -2,60 +2,62 @@
 layout: layouts/article.njk
 permalink: /fr/training-guide/boxing/index.html
 canonicalPath: /fr/training-guide/boxing/
-title: "Boxe : exercices, rounds et minuteur – i.Timer"
-description: "Découvre le shadow boxing, les déplacements, le sac et les pattes d’ours, puis essaie trois rounds avec le minuteur de boxe i.Timer."
-heading: "Entraînement de boxe"
-intro: "Trouve ton rythme avec des déplacements, du shadow boxing et du sac. Donne un objectif à chaque round et récupère pendant les pauses."
-socialImage: /assets/relaunch/training-guide/boxing-rounds.jpg
-socialImageWidth: 1440
-socialImageHeight: 810
-socialImageAlt: "Un homme en gants noirs s’entraîne sur un sac de frappe dans une salle de boxe"
-articleImageSmall:
-  url: /assets/relaunch/training-guide/boxing-rounds-768.jpg
-  width: 768
+title: "Entraîne-toi comme Mike Tyson : 12 minutes de boxe | i.Timer"
+description: "Essaie une séance de boxe de 12 minutes inspirée de Mike Tyson. Quatre rounds de boxe dans le vide, de jeu de jambes et d’exercices au poids du corps, sans matériel."
+heading: "Entraîne-toi comme Mike Tyson : 12 minutes de boxe"
+intro: "Une vitesse explosive, des enchaînements puissants et des déplacements incessants. À seulement 20 ans, Mike Tyson est devenu le plus jeune champion du monde des poids lourds de l’histoire de la boxe. Derrière sa puissance de frappe se cachait une philosophie d’entraînement fondée sur la répétition, la préparation physique et la discipline."
+socialImage: /assets/relaunch/training-guide/mike-tyson-tyrell-biggs-1987.webp
+socialImageWidth: 600
+socialImageHeight: 338
+socialImageAlt: "Mike Tyson s’appuie sur les cordes tandis que Tyrell Biggs est au sol lors de leur combat pour le titre en 1987"
+articleImageCredit: partials/boxing-photo-credit.njk
 appCta: true
+articleClass: boxing-article
 ---
 
-## Qu’est-ce que l’entraînement de boxe ?
+Même sans ring, tu peux retrouver un peu de cette intensité dans ton propre entraînement.
 
-La boxe classique travaille les déplacements, la technique, le rythme et la condition physique. Une séance peut inclure du shadow boxing, du sac et des pattes d’ours. La préparation à la compétition peut ajouter du sparring encadré. La boxe fitness reprend ces exercices pour la forme sans contact entre participants, seul ou en cours avec un coach. [Cleveland Clinic][1]
+## Qu’est-ce qui rendait l’entraînement de Mike Tyson si efficace ?
 
-## Quels sont les bienfaits ?
+Sous la direction du légendaire entraîneur Cus D’Amato, Tyson a développé un style bien à lui, mêlant vitesse, gestes explosifs et mouvements de tête incessants.
 
-- **Cardio.** Bouger pendant un round élève la fréquence cardiaque et peut améliorer l’endurance aérobie au fil du temps. [Harvard Health][2]
-- **Endurance musculaire.** Les pas et frappes répétés sollicitent jambes, épaules et tronc. [Cleveland Clinic][1]
-- **Travail complet.** Tes jambes te déplacent, ton tronc pivote et tes bras donnent le rythme. [Cleveland Clinic][1]
-- **Coordination.** Associer tes gestes aux déplacements ou suivre les indications du coach travaille le timing et la coordination œil-main. [Harvard Health][2]
-- **Agilité et équilibre.** Change de direction et tourne avec fluidité pour rester stable en mouvement. [Harvard Health sur les déplacements][3]
-- **Une pause mentale.** Te concentrer sur le rythme aide à faire une coupure. De premières études suggèrent que la boxe sans contact pourrait avoir des effets sur le stress et l’humeur. [Revue exploratoire][4]
+Trois éléments se démarquent dans son entraînement :
 
-## Quatre façons de t’entraîner
+- **Vitesse et coordination :** Enchaîner les coups rapidement et avec maîtrise.
+- **Jeu de jambes et déplacements :** Garder l’équilibre en changeant constamment de position.
+- **Condition physique :** Développer assez d’endurance pour garder une bonne technique jusqu’à la fin de chaque round.
 
-- **Shadow boxing.** Déplace-toi et frappe dans le vide pour travailler rythme et coordination.
-- **Sac de frappe.** Alterne des efforts courts au sac et des déplacements faciles à une allure régulière.
-- **Déplacements.** Enchaîne des pas avant, arrière et latéraux pour travailler l’équilibre.
-- **Pattes d’ours.** Réagis aux consignes d’un coach ou d’un partenaire qui tient les cibles et garde un rythme régulier. [Cleveland Clinic][1]
+Dans un entretien avec Boxing News, Tyson a souligné l’importance de la vitesse, des déplacements et du travail au sac.
 
-## Une séance en trois rounds
+## Comment se déroule un entraînement de boxe ?
 
-Échauffe-toi **cinq minutes** avec des pas et des mouvements de bras faciles. Prévois aussi **cinq minutes** de retour au calme. [Mayo Clinic][5]
+En boxe professionnelle, un round dure généralement trois minutes, suivies d’une minute de récupération. Cette alternance fait de la boxe une forme d’entraînement fractionné.
 
-Travaille **trois minutes par round** et récupère **une minute entre les rounds**, en marchant lentement ou en laissant ta respiration se calmer.
+Même sans adversaire, la boxe fitness peut t’aider à travailler ton endurance, ta coordination et ton équilibre.
 
-1. **Déplacements et équilibre.** Avance et recule, puis fais des pas de côté avant de mélanger les directions.
-2. **Shadow boxing et rythme.** Alterne 30 secondes de shadow boxing tranquille et 30 secondes de déplacements légers.
-3. **Sac et allure.** Si tu connais déjà le sac, alterne 20 secondes de frappes légères et 40 secondes de mouvement facile. Tu peux garder le même rythme sans matériel avec du shadow boxing.
+## Ta séance de boxe de 12 minutes inspirée de Tyson
 
-### Adapter à ton niveau
+Pas besoin de matériel, de partenaire de sparring ni de ring. Échauffe-toi quelques minutes, puis fais quatre rounds de deux minutes. Prends une minute de récupération après chaque round.
 
-Commence par **une ou deux minutes par round** en gardant la minute de récupération. Passe à trois minutes quand les tours deviennent réguliers. Si tu as déjà l’habitude, allonge les efforts du dernier round, par exemple 30 secondes de sac et 30 secondes faciles.
+| Round | Exercice |
+|---|---|
+| 1 | Boxe dans le vide avec des coups maîtrisés et des déplacements légers |
+| 2 | Jeu de jambes avec des déplacements vers l’avant, l’arrière et les côtés |
+| 3 | Squats au poids du corps et boxe dans le vide à faible intensité |
+| 4 | Boxe dans le vide en combinant coups et déplacements |
 
-## La boxe avec i.Timer
+Privilégie la technique et dose la puissance de tes coups. Garde les genoux souples et évite de verrouiller complètement les coudes quand tu frappes.
 
-Le modèle **Boxe** lance **3 rounds de 3 minutes, avec 1 minute de repos**. Le minuteur annonce les transitions. S’il enchaîne sur une récupération après le dernier round, utilise-la pour commencer ton retour au calme.
+## Envie de corser la séance ?
 
-[1]: https://health.clevelandclinic.org/benefits-of-boxing
-[2]: https://www.harvardhealth.org/exercise-and-fitness/punch-up-your-exercise-routine-with-fitness-boxing
-[3]: https://www.harvardhealth.org/healthy-aging-and-longevity/punch-up-your-fitness
-[4]: https://pubmed.ncbi.nlm.nih.gov/37426738/
-[5]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517
+- **Débutant :** Réduis les rounds à une minute.
+- **Intermédiaire :** Fais la séance complète de 12 minutes.
+- **Avancé :** Passe à trois minutes par round ou ajoute des rounds.
+
+Travaille ta technique avant d’augmenter l’intensité.
+
+## Lance ta séance avec i.Timer
+
+Règle tes rounds et ton temps de récupération. Laisse i.Timer gérer le chrono pendant que tu te concentres sur tes mouvements.
+
+**Ready. Set. Train.**

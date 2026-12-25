@@ -2,7 +2,7 @@
 
 The Eleventy source is in `src/`. Keep shared layouts and navigation in `src/_includes/` and locale settings in `src/_data/locales.json`. Build with `npm ci` and `npm run build`. Preview with `npm run dev`. GitHub Pages should serve the generated `_site` directory when deployment is authorized.
 
-Preserve public URLs and the full provider information on `/contact.html` and `/kontakt.html`. Keep `CNAME`, `app-ads.txt` and `robots.txt` byte for byte. The canonical domain is `https://code-nature.in`.
+Preserve public URLs and the full provider information on `/contact.html` and `/kontakt.html`. Keep `CNAME`, `app-ads.txt` and `robots.txt` byte for byte. The canonical domain is `https://code-nature.com`.
 
 ## SEO foundations
 

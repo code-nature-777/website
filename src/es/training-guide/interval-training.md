@@ -6,13 +6,14 @@ title: "Entrenamiento por intervalos: beneficios, pausas y sesión 90/90 – i.T
 description: "Ajusta los tiempos de actividad y descanso para caminar, correr, pedalear o remar. Prueba una sesión de carrera y marcha de 90/90."
 heading: "Entrenamiento por intervalos"
 intro: "Alterna actividad y recuperación para adaptar la sesión a tu objetivo, desde ganar resistencia hasta practicar un ritmo más rápido."
-socialImage: /assets/relaunch/training-guide/interval-running.jpg
+socialImage: /assets/relaunch/training-guide/interval-athlete.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Una persona corre a ritmo regular por un sendero de grava en un parque a primera hora"
+socialImageAlt: "Una deportista lleva una rodilla hacia el pecho en posición de plancha alta"
 articleImageSmall:
-  url: /assets/relaunch/training-guide/interval-running-768.jpg
+  url: /assets/relaunch/training-guide/interval-athlete-768.webp
   width: 768
+articleImageCredit: partials/interval-photo-credit.njk
 appCta: true
 ---
 

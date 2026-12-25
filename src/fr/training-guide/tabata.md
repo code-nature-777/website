@@ -2,56 +2,63 @@
 layout: layouts/article.njk
 permalink: /fr/training-guide/tabata/index.html
 canonicalPath: /fr/training-guide/tabata/
-title: "Tabata : format 20/10, bienfaits et minuteur – i.Timer"
-description: "Découvre le protocole Tabata, ses bienfaits et une séance pratique de quatre minutes avec le minuteur 20/10 d’i.Timer."
-heading: "Le Tabata en quatre minutes"
-intro: "Alterne 20 secondes d’effort et 10 secondes de repos. Voici comment adapter ce format à un exercice que tu maîtrises."
-socialImage: /assets/relaunch/training-guide/tabata-bike.jpg
+title: "La séance de 4 minutes d’Izumi Tabata : courte, intense et efficace | i.Timer"
+description: "Découvre les recherches d’Izumi Tabata et essaie une séance de 4 minutes en huit rounds. Alterne 20 secondes d’effort et 10 secondes de récupération."
+heading: "La séance de 4 minutes d’Izumi Tabata : courte, intense et efficace"
+intro: "Quatre minutes. Huit rounds. Une méthode d’entraînement efficace."
+socialImage: /assets/relaunch/training-guide/tabata-ergometer.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Une femme s’entraîne sur un vélo stationnaire dans un studio éclairé de côté"
+socialImageAlt: "Un homme pédale sur un vélo d’intérieur, penché sur le guidon dans une salle de sport peu éclairée"
 articleImageSmall:
-  url: /assets/relaunch/training-guide/tabata-bike-768.jpg
+  url: /assets/relaunch/training-guide/tabata-ergometer-768.webp
   width: 768
+articleImageCredit: partials/tabata-photo-credit.njk
 appCta: true
+articleClass: tabata-article
 ---
 
-## Qu’est-ce que le Tabata ?
+En 1996, le chercheur japonais en sciences du sport Izumi Tabata et son équipe ont montré que de courts intervalles intenses sur un vélo stationnaire pouvaient améliorer les capacités aérobies et anaérobies. Aujourd’hui, cette approche est l’une des méthodes d’entraînement fractionné les plus connues au monde.
 
-Le minuteur Tabata enchaîne **8 tours de 20 secondes d’effort et 10 secondes de repos**. En comptant la dernière pause, le bloc dure quatre minutes. Cette récupération courte le distingue des [intervalles HIIT plus longs](/fr/training-guide/hiit/).
+<h2 id="tabata-benefits">Pourquoi le Tabata vaut le détour</h2>
 
-Izumi Tabata et son équipe ont étudié sept ou huit efforts très intenses de 20 secondes sur un vélo, séparés par des pauses de 10 secondes. Le format 20/10 s’adapte à la maison comme en cours collectif. L’exercice et l’intensité déterminent le stimulus. [Revue d’Izumi Tabata][1]
+- **Améliore ta forme cardiovasculaire.** Fais travailler ton cœur et tes poumons pour gagner en endurance au fil du temps.
+- **Développe ton endurance musculaire.** Habitue tes muscles à soutenir des efforts répétés.
+- **Gagne en aisance à haute intensité.** Entraîne-toi à soutenir des efforts courts et exigeants.
+- **Gagne du temps.** Une séance courte trouve sa place même dans une journée bien remplie.
 
-<h2 id="tabata-benefits">Quels sont les bienfaits du Tabata ?</h2>
+Dans la petite étude de six semaines menée par Tabata, le protocole original de cyclisme à haute intensité a augmenté la capacité anaérobie de 28 % et amélioré la consommation maximale d’oxygène.
 
-- **Capacité cardio.** Après six semaines de vélo selon le protocole d’origine, les participants ont augmenté leur consommation maximale d’oxygène (VO₂max). [Tabata et al., 1996][2]
-- **Capacité anaérobie.** La même étude observe une amélioration de la capacité à fournir de l’énergie pour des efforts courts et intenses. [Tabata et al., 1996][2]
-- **Deux filières énergétiques sollicitées.** Une étude ultérieure a montré que le protocole d’origine sollicitait fortement les filières aérobie et anaérobie au cours de la même séance. [Tabata et al., 1997][3]
-- **Un bloc compact.** Huit efforts et leurs pauses tiennent en quatre minutes, auxquelles s’ajoutent l’échauffement et le retour au calme. [Revue de 2019][1]
-- **Endurance musculaire.** Des squats ou des pas latéraux répétés peuvent solliciter les muscles sur plusieurs tours, selon le mouvement et son exécution. [Revue du fractionné complet][4]
-- **Un format polyvalent.** Tu peux utiliser le 20/10 chez toi, en salle ou dehors, avec un vélo ou des exercices au poids du corps. [Exemples de Harvard][5]
+## Ta séance de 4 minutes inspirée du Tabata
 
-L’étude originale portait sur des séances répétées à une charge très élevée et contrôlée. Dans un bloc 20/10 adapté à ton niveau, les effets dépendent de l’exercice, de l’effort et de ta régularité. [Revue de 2019][1]
+Le principe est simple :
 
-## Choisis un mouvement facile à répéter
+- 20 secondes d’effort
+- 10 secondes de récupération
+- 8 rounds
+- 4 minutes au total
 
-Ralentis au début des pauses sur un vélo, ou essaie des squats contrôlés ou des pas latéraux sans matériel. Garde le même exercice pendant tout le bloc pour récupérer entre les tours. [Exemples de Harvard][5]
+Après t’être échauffé, fais ces quatre exercices deux fois :
 
-## Ton bloc Tabata en quatre minutes
+| Round | Exercice |
+|---|---|
+| 1 | Squats au poids du corps |
+| 2 | Jumping jacks sans saut (step jacks) |
+| 3 | Montées de genoux debout |
+| 4 | Pompes inclinées, mains surélevées |
 
-1. **Échauffe-toi cinq minutes.** Commence doucement et accélère peu à peu.
-2. **Fais huit tours.** Bouge 20 secondes à un rythme que tu peux tenir, puis repose-toi 10 secondes. Au besoin, fais moins de tours ou [récupère plus longtemps](/fr/training-guide/interval-training/).
-3. **Reviens au calme cinq minutes**, en marchant ou en pédalant doucement.
+Aucun matériel de sport particulier n’est nécessaire.
 
-Les quatre minutes concernent le bloc d’intervalles. [Conseils de la Mayo Clinic][6]
+## Entraîne-toi à ton rythme
 
-## Le modèle Tabata dans i.Timer
+Commence à un rythme que tu peux tenir et soigne ta technique. À mesure que ta condition physique s’améliore, augmente progressivement l’intensité ou choisis des exercices plus difficiles.
 
-Lance **Tabata** après l’échauffement pour **20 secondes d’effort, 10 secondes de repos et 8 tours**. Le minuteur signale les transitions pour que tu restes concentré sur le mouvement.
+Le protocole original sur vélo allait jusqu’à l’épuisement. Cette version est adaptée à la pratique de loisir. Si tu débutes, prends des pauses plus longues si nécessaire. Termine par un retour au calme.
 
-[1]: https://link.springer.com/article/10.1007/s12576-019-00676-7
-[2]: https://doi.org/10.1097/00005768-199610000-00018
-[3]: https://waseda.elsevierpure.com/en/publications/metabolic-profile-of-high-intensity-intermittent-exercises/
-[4]: https://www.mdpi.com/1660-4601/19/15/9559
-[5]: https://nutritionsource.hsph.harvard.edu/high-intensity-interval-training/
-[6]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517
+## Lance ta séance avec i.Timer
+
+Sélectionne le modèle Tabata et laisse i.Timer chronométrer chaque intervalle.
+
+Quatre minutes de mouvement peuvent être le début d’une routine qui te rend plus fort.
+
+**Ready. Set. Train.**

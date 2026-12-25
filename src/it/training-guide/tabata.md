@@ -2,56 +2,63 @@
 layout: layouts/article.njk
 permalink: /it/training-guide/tabata/index.html
 canonicalPath: /it/training-guide/tabata/
-title: "Tabata: intervalli 20/10, benefici e timer – i.Timer"
-description: "Scopri il protocollo Tabata e i suoi benefici, poi prova un blocco da quattro minuti con il timer 20/10 di i.Timer."
-heading: "Tabata in quattro minuti"
-intro: "Fai 20 secondi di attività e recupera per 10. Scegli un movimento che puoi ripetere con controllo."
-socialImage: /assets/relaunch/training-guide/tabata-bike.jpg
+title: "L’allenamento di 4 minuti di Izumi Tabata: breve, intenso ed efficace | i.Timer"
+description: "Scopri la ricerca di Izumi Tabata e prova un allenamento di 4 minuti con otto round da 20 secondi di esercizio e 10 secondi di recupero."
+heading: "L’allenamento di 4 minuti di Izumi Tabata: breve, intenso ed efficace"
+intro: "Quattro minuti. Otto round. Un metodo di allenamento efficace."
+socialImage: /assets/relaunch/training-guide/tabata-ergometer.webp
 socialImageWidth: 1440
 socialImageHeight: 810
-socialImageAlt: "Una donna si allena su una cyclette in una sala con luce laterale"
+socialImageAlt: "Un uomo pedala su una cyclette, chino sul manubrio in una palestra poco illuminata"
 articleImageSmall:
-  url: /assets/relaunch/training-guide/tabata-bike-768.jpg
+  url: /assets/relaunch/training-guide/tabata-ergometer-768.webp
   width: 768
+articleImageCredit: partials/tabata-photo-credit.njk
 appCta: true
+articleClass: tabata-article
 ---
 
-## Che cos’è il Tabata?
+Nel 1996 il ricercatore giapponese in scienze dello sport Izumi Tabata e il suo gruppo dimostrarono che intervalli brevi e intensi sulla cyclette potevano migliorare sia la capacità aerobica sia quella anaerobica. Oggi il Tabata è uno dei metodi di allenamento a intervalli più conosciuti al mondo.
 
-Il timer Tabata alterna **20 secondi di lavoro e 10 di recupero per 8 round**. Con l’ultima pausa il blocco dura quattro minuti. Il recupero breve distingue questo formato dagli [intervalli HIIT più lunghi](/it/training-guide/hiit/).
+<h2 id="tabata-benefits">Perché vale la pena provare il Tabata</h2>
 
-Izumi Tabata e colleghi studiarono sette o otto sforzi molto intensi da 20 secondi sulla bici, separati da 10 secondi di recupero. Lo schema 20/10 si adatta anche alle lezioni di gruppo o agli allenamenti a casa. Movimento e intensità determinano lo stimolo. [Revisione di Izumi Tabata][1]
+- **Migliora la forma cardiovascolare.** Fai lavorare cuore e polmoni per migliorare la resistenza nel tempo.
+- **Sviluppa la resistenza muscolare.** Abitua i muscoli a sostenere sforzi ripetuti.
+- **Migliora le prestazioni ad alta intensità.** Allena la capacità di affrontare sforzi brevi e impegnativi.
+- **Risparmia tempo.** Un allenamento breve trova spazio anche nelle giornate più piene.
 
-<h2 id="tabata-benefits">Quali sono i benefici del Tabata?</h2>
+Nel piccolo studio di sei settimane di Tabata, il protocollo originale di ciclismo ad alta intensità aumentò la capacità anaerobica del 28% e migliorò il consumo massimo di ossigeno.
 
-- **Forma cardiovascolare.** Dopo sei settimane con il protocollo originale sulla bici, i partecipanti aumentarono il loro consumo massimo di ossigeno (VO₂max). [Tabata et al., 1996][2]
-- **Capacità anaerobica.** Nello stesso studio migliorò la capacità di fornire energia per sforzi brevi e intensi. [Tabata et al., 1996][2]
-- **Due sistemi energetici.** Uno studio successivo mostrò che il protocollo originale sollecitava molto sia il sistema aerobico sia quello anaerobico nella stessa sessione. [Tabata et al., 1997][3]
-- **Allenamento breve.** Otto sforzi e le rispettive pause durano quattro minuti, più riscaldamento e defaticamento. [Revisione del 2019][1]
-- **Resistenza muscolare.** Ripetere squat o passi laterali può mettere alla prova i muscoli per vari round, a seconda del movimento e dell’esecuzione. [Revisione sul lavoro a tutto corpo][4]
-- **Un formato versatile.** Puoi usare il 20/10 in casa, in palestra o all’aperto, su una cyclette o a corpo libero. [Esempi di Harvard][5]
+## Il tuo allenamento di 4 minuti in stile Tabata
 
-Lo studio originale utilizzava carichi molto elevati e prestabiliti in più sessioni. In un normale blocco da quattro minuti gli effetti dipendono da movimento, intensità e costanza. [Revisione del 2019][1]
+La struttura è semplice:
 
-## Scegli un movimento che puoi ripetere
+- 20 secondi di esercizio
+- 10 secondi di recupero
+- 8 round
+- 4 minuti in tutto
 
-In cyclette puoi rallentare facilmente durante le pause. A corpo libero prova squat controllati o passi laterali. Usa lo stesso movimento per tutto il blocco, così puoi dedicare le pause al recupero. [Esempi di Harvard][5]
+Dopo il riscaldamento, esegui questi quattro esercizi due volte:
 
-## Un blocco Tabata da quattro minuti
+| Round | Esercizio |
+|---|---|
+| 1 | Squat a corpo libero |
+| 2 | Jumping jack senza salto (step jack) |
+| 3 | Sollevamenti delle ginocchia in piedi |
+| 4 | Piegamenti con le mani su un rialzo |
 
-1. **Riscaldati cinque minuti.** Parti piano con il movimento scelto e aumenta gradualmente lo sforzo.
-2. **Fai otto round.** Muoviti per 20 secondi e recupera per 10. Mantieni una tecnica stabile. Se serve, riduci i round o [allunga la pausa](/it/training-guide/interval-training/).
-3. **Defatica cinque minuti** camminando o pedalando piano.
+Non servono attrezzi particolari.
 
-I quattro minuti si riferiscono al blocco di intervalli. [Mayo Clinic][6]
+## Allenati al tuo ritmo
 
-## Il modello Tabata in i.Timer
+Inizia con un ritmo che riesci a sostenere e cura la tecnica. Man mano che migliori la forma fisica, aumenta gradualmente l’intensità o scegli esercizi più impegnativi.
 
-Dopo il riscaldamento scegli **Tabata** per **20 secondi di attività, 10 di recupero e 8 round**. Il timer segnala i cambi per permetterti di concentrarti sul movimento.
+Il protocollo originale sulla cyclette portava allo sfinimento. Questa variante è pensata per chi si allena nel tempo libero. Se sei all’inizio, allunga le pause quando ne hai bisogno. Concludi con una fase di defaticamento.
 
-[1]: https://link.springer.com/article/10.1007/s12576-019-00676-7
-[2]: https://doi.org/10.1097/00005768-199610000-00018
-[3]: https://waseda.elsevierpure.com/en/publications/metabolic-profile-of-high-intensity-intermittent-exercises/
-[4]: https://www.mdpi.com/1660-4601/19/15/9559
-[5]: https://nutritionsource.hsph.harvard.edu/high-intensity-interval-training/
-[6]: https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20045517
+## Inizia ad allenarti con i.Timer
+
+Seleziona il modello Tabata e lascia che i.Timer tenga il tempo per ogni intervallo.
+
+Quattro minuti di movimento possono essere l’inizio di una routine che ti rende più forte.
+
+**Ready. Set. Train.**
